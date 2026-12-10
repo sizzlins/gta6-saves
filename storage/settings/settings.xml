@@ -46,7 +46,7 @@
     <smallCullThreshold value="1.000000" />
     <maxTexUpgradesPerFrame value="5" />
     <lensFlaresScreenResDivExponent value="2" />
-    <motionBlur value="true" />
+    <motionBlur value="false" />
     <motionBlurLimit value="16.000000" />
     <motionBlurScale value="1.000000" />
     <rtLODLightShadows value="false" />
