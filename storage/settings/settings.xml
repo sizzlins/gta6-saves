@@ -85,8 +85,8 @@
       <denominator value="1" />
     </refreshRate>
     <resolutionFullscreen>
-      <width value="1280" />
-      <height value="720" />
+      <width value="1664" />
+      <height value="936" />
     </resolutionFullscreen>
     <tripleBuffered value="false" />
     <frameRateLimit value="60" />
