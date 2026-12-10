@@ -21,7 +21,7 @@ if errorlevel 8 (echo Failed to sync storage.& if "%NOPAUSE%"=="0" pause & exit 
 if exist "%LIVE%\settings.ini" copy /y "%LIVE%\settings.ini" "%DEST%\settings.ini" >nul
 if exist "%LIVE%\menu_style.ini" copy /y "%LIVE%\menu_style.ini" "%DEST%\menu_style.ini" >nul
 
-powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '::PS_README::', 2; & ([scriptblock]::Create($s[1])) '%DEST%'"
+powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_README::\r?$', 2; & ([scriptblock]::Create($s[1])) '%DEST%'"
 if errorlevel 1 (echo Failed to update README.md.& if "%NOPAUSE%"=="0" pause & exit /b 1)
 
 cd /d "%DEST%"
