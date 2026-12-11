@@ -1,17 +1,19 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Total: **22 manual saves** (15 active + 7 archived) + **1 autosave**.
+Total: **24 manual saves** (15 active + 9 archived) + **1 autosave**.
 
-Last updated: 2026-12-11 21:22 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
+Last updated: 2026-12-12 00:47 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
 
 ## Active Slots (`saves/`)
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
+| **Slot 9** | **Afternoon Delight (36.6%)** | `SARC0008` | `v2` | 2026-12-12 00:46 | 426.8 KB |
+| **Autosave** | **(Autosave) Afternoon Delight (36.6%)** | `SARC0015` | `v596` | 2026-12-12 00:42 | 427.1 KB |
+| **Slot 8** | **Afternoon Delight (36.6%)** | `SARC0007` | `v2` | 2026-12-12 00:06 | 413.7 KB |
+| **Profile** | **Player** | `Player` | `v30` | 2026-12-11 23:29 | 2.3 KB |
 | **Slot 7** | **Afternoon Delight (36.6%)** | `SARC0006` | `v2` | 2026-12-11 21:21 | 420.6 KB |
-| **Autosave** | **(Autosave) Afternoon Delight (36.6%)** | `SARC0015` | `v570` | 2026-12-11 21:20 | 421 KB |
 | **Slot 6** | **Afternoon Delight (36.6%)** | `SARC0005` | `v2` | 2026-12-11 20:50 | 418.4 KB |
-| **Profile** | **Player** | `Player` | `v29` | 2026-12-11 20:01 | 2.3 KB |
 | **Slot 5** | **Thrillbillies (35.6%)** | `SARC0004` | `v2` | 2026-12-11 19:35 | 402.7 KB |
 | **Slot 4** | **Thrillbillies (35.6%)** | `SARC0003` | `v2` | 2026-12-11 19:28 | 400.6 KB |
 | **Slot 3** | **Thrillbillies (35.6%)** | `SARC0002` | `v3` | 2026-12-11 18:38 | 412.5 KB |
@@ -24,13 +26,13 @@ Last updated: 2026-12-11 21:22 (auto-generated from save headers; folder names k
 | **Slot 13** | **Recalibration (20.8%)** | `SARC0012` | `v1` | 2026-12-10 17:46 | 359.6 KB |
 | **Slot 14** | **Recalibration (20.8%)** | `SARC0013` | `v3` | 2026-12-10 14:19 | 356.4 KB |
 | **Slot 15** | **Day Release (17.8%)** | `SARC0014` | `v1` | 2026-12-10 06:58 | 338.8 KB |
-| **Slot 9** | **Building a Life (16.8%)** | `SARC0008` | `v1` | 2026-12-09 20:56 | 344.1 KB |
-| **Slot 8** | **Buck Me (12.9%)** | `SARC0007` | `v1` | 2026-12-09 18:33 | 332 KB |
 
 ## Archived Saves (`archive/`)
 
 | Original Slot | Mission / Label | Container | Rev | Saved At | Size | Folder |
 |---|---|---|---|---|---|---|
+| **Slot 9** | **Building a Life (16.8%)** | `SARC0008` | `v1` | 2026-12-09 20:56 | 344.1 KB | `archive/2026-12-09_2056_SARC0008_v1_Building-a-Life` |
+| **Slot 8** | **Buck Me (12.9%)** | `SARC0007` | `v1` | 2026-12-09 18:33 | 332 KB | `archive/2026-12-09_1833_SARC0007_v1_Buck-Me` |
 | **Slot 7** | **Coming Home (11.9%)** | `SARC0006` | `v1` | 2026-12-09 17:23 | 319.5 KB | `archive/2026-12-09_1723_SARC0006_v1_Coming-Home` |
 | **Slot 6** | **Coming Home (11.9%)** | `SARC0005` | `v1` | 2026-12-09 14:53 | 313.6 KB | `archive/2026-12-09_1453_SARC0005_v1_Coming-Home` |
 | **Slot 5** | **Island Dreams (10.9%)** | `SARC0004` | `v1` | 2026-12-09 13:31 | 314.3 KB | `archive/2026-12-09_1331_SARC0004_v1_Island-Dreams` |
