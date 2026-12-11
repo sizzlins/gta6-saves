@@ -14,7 +14,7 @@
     <hdrPeakBrightness value="1000" />
     <hdrBlackLevels value="50" />
     <hdrFilmicMode value="true" />
-    <gamma value="23" />
+    <gamma value="30" />
     <anisotropicFiltering value="0" />
     <desiredFPS value="30" />
     <fsrQuality value="0" />

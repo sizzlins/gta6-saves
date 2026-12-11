@@ -1,36 +1,42 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Total: **24 manual saves** (15 active + 9 archived) + **1 autosave**.
+Total: **30 manual saves** (15 active + 15 archived) + **1 autosave**.
 
-Last updated: 2026-12-12 00:47 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
+Last updated: 2026-12-12 03:27 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
 
 ## Active Slots (`saves/`)
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
+| **Slot 11** | **Welcome to Vice City (39.6%)** | `SARC0010` | `v2` | 2026-12-12 03:26 | 428.6 KB |
+| **Autosave** | **(Autosave) Welcome to Vice City (39.6%)** | `SARC0015` | `v658` | 2026-12-12 03:26 | 428.7 KB |
+| **Profile** | **Player** | `Player` | `v31` | 2026-12-12 03:10 | 2.3 KB |
+| **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v31` | 2026-12-12 03:10 | 7.6 KB |
+| **Slot 10** | **Twist Wrist, Smash, Grab (37.6%)** | `SARC0009` | `v2` | 2026-12-12 02:50 | 441.2 KB |
+| **Slot 12** | **Twist Wrist, Smash, Grab (37.6%)** | `SARC0011` | `v2` | 2026-12-12 02:43 | 436.5 KB |
+| **Slot 13** | **Twist Wrist, Smash, Grab (37.6%)** | `SARC0012` | `v2` | 2026-12-12 02:29 | 434.9 KB |
+| **Slot 14** | **Afternoon Delight (36.6%)** | `SARC0013` | `v4` | 2026-12-12 02:12 | 433.2 KB |
+| **Slot 15** | **Afternoon Delight (36.6%)** | `SARC0014` | `v2` | 2026-12-12 01:14 | 425.2 KB |
 | **Slot 9** | **Afternoon Delight (36.6%)** | `SARC0008` | `v2` | 2026-12-12 00:46 | 426.8 KB |
-| **Autosave** | **(Autosave) Afternoon Delight (36.6%)** | `SARC0015` | `v596` | 2026-12-12 00:42 | 427.1 KB |
 | **Slot 8** | **Afternoon Delight (36.6%)** | `SARC0007` | `v2` | 2026-12-12 00:06 | 413.7 KB |
-| **Profile** | **Player** | `Player` | `v30` | 2026-12-11 23:29 | 2.3 KB |
 | **Slot 7** | **Afternoon Delight (36.6%)** | `SARC0006` | `v2` | 2026-12-11 21:21 | 420.6 KB |
 | **Slot 6** | **Afternoon Delight (36.6%)** | `SARC0005` | `v2` | 2026-12-11 20:50 | 418.4 KB |
 | **Slot 5** | **Thrillbillies (35.6%)** | `SARC0004` | `v2` | 2026-12-11 19:35 | 402.7 KB |
 | **Slot 4** | **Thrillbillies (35.6%)** | `SARC0003` | `v2` | 2026-12-11 19:28 | 400.6 KB |
 | **Slot 3** | **Thrillbillies (35.6%)** | `SARC0002` | `v3` | 2026-12-11 18:38 | 412.5 KB |
-| **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v22` | 2026-12-11 17:29 | 7.6 KB |
 | **Slot 2** | **Slam Dunk (32.7%)** | `SARC0001` | `v3` | 2026-12-11 12:50 | 390.6 KB |
 | **Slot 1** | **Behind on Payments (31.7%)** | `SARC0000` | `v2` | 2026-12-11 01:01 | 378.8 KB |
-| **Slot 11** | **Moses (30.7%)** | `SARC0010` | `v1` | 2026-12-11 00:46 | 378.8 KB |
-| **Slot 10** | **Girls' Trip (29.7%)** | `SARC0009` | `v1` | 2026-12-10 20:31 | 357.9 KB |
-| **Slot 12** | **What's in the Bag? (26.7%)** | `SARC0011` | `v1` | 2026-12-10 18:57 | 355.2 KB |
-| **Slot 13** | **Recalibration (20.8%)** | `SARC0012` | `v1` | 2026-12-10 17:46 | 359.6 KB |
-| **Slot 14** | **Recalibration (20.8%)** | `SARC0013` | `v3` | 2026-12-10 14:19 | 356.4 KB |
-| **Slot 15** | **Day Release (17.8%)** | `SARC0014` | `v1` | 2026-12-10 06:58 | 338.8 KB |
 
 ## Archived Saves (`archive/`)
 
 | Original Slot | Mission / Label | Container | Rev | Saved At | Size | Folder |
 |---|---|---|---|---|---|---|
+| **Slot 11** | **Moses (30.7%)** | `SARC0010` | `v1` | 2026-12-11 00:46 | 378.8 KB | `archive/2026-12-11_0046_SARC0010_v1_Moses` |
+| **Slot 10** | **Girls' Trip (29.7%)** | `SARC0009` | `v1` | 2026-12-10 20:31 | 357.9 KB | `archive/2026-12-10_2031_SARC0009_v1_Girls-Trip` |
+| **Slot 12** | **What's in the Bag? (26.7%)** | `SARC0011` | `v1` | 2026-12-10 18:57 | 355.2 KB | `archive/2026-12-10_1857_SARC0011_v1_What-s-in-the-Bag` |
+| **Slot 13** | **Recalibration (20.8%)** | `SARC0012` | `v1` | 2026-12-10 17:46 | 359.6 KB | `archive/2026-12-10_1746_SARC0012_v1_Recalibration` |
+| **Slot 14** | **Recalibration (20.8%)** | `SARC0013` | `v3` | 2026-12-10 14:19 | 356.4 KB | `archive/2026-12-10_1419_SARC0013_v3_Recalibration` |
+| **Slot 15** | **Day Release (17.8%)** | `SARC0014` | `v1` | 2026-12-10 06:58 | 338.8 KB | `archive/2026-12-10_0658_SARC0014_v1_Day-Release` |
 | **Slot 9** | **Building a Life (16.8%)** | `SARC0008` | `v1` | 2026-12-09 20:56 | 344.1 KB | `archive/2026-12-09_2056_SARC0008_v1_Building-a-Life` |
 | **Slot 8** | **Buck Me (12.9%)** | `SARC0007` | `v1` | 2026-12-09 18:33 | 332 KB | `archive/2026-12-09_1833_SARC0007_v1_Buck-Me` |
 | **Slot 7** | **Coming Home (11.9%)** | `SARC0006` | `v1` | 2026-12-09 17:23 | 319.5 KB | `archive/2026-12-09_1723_SARC0006_v1_Coming-Home` |
