@@ -1,17 +1,19 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Total: **30 manual saves** (15 active + 15 archived) + **1 autosave**.
+Total: **32 manual saves** (15 active + 17 archived) + **1 autosave**.
 
-Last updated: 2026-12-12 03:27 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
+Last updated: 2026-12-12 05:06 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
 
 ## Active Slots (`saves/`)
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
+| **Slot 2** | **Welcome to Vice City (39.6%)** | `SARC0001` | `v4` | 2026-12-12 05:06 | 429.1 KB |
+| **Autosave** | **(Autosave) Welcome to Vice City (39.6%)** | `SARC0015` | `v673` | 2026-12-12 05:05 | 428.7 KB |
+| **Slot 1** | **Welcome to Vice City (39.6%)** | `SARC0000` | `v3` | 2026-12-12 04:52 | 428.4 KB |
+| **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v32` | 2026-12-12 04:48 | 7.6 KB |
+| **Profile** | **Player** | `Player` | `v32` | 2026-12-12 04:47 | 2.3 KB |
 | **Slot 11** | **Welcome to Vice City (39.6%)** | `SARC0010` | `v2` | 2026-12-12 03:26 | 428.6 KB |
-| **Autosave** | **(Autosave) Welcome to Vice City (39.6%)** | `SARC0015` | `v658` | 2026-12-12 03:26 | 428.7 KB |
-| **Profile** | **Player** | `Player` | `v31` | 2026-12-12 03:10 | 2.3 KB |
-| **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v31` | 2026-12-12 03:10 | 7.6 KB |
 | **Slot 10** | **Twist Wrist, Smash, Grab (37.6%)** | `SARC0009` | `v2` | 2026-12-12 02:50 | 441.2 KB |
 | **Slot 12** | **Twist Wrist, Smash, Grab (37.6%)** | `SARC0011` | `v2` | 2026-12-12 02:43 | 436.5 KB |
 | **Slot 13** | **Twist Wrist, Smash, Grab (37.6%)** | `SARC0012` | `v2` | 2026-12-12 02:29 | 434.9 KB |
@@ -24,13 +26,13 @@ Last updated: 2026-12-12 03:27 (auto-generated from save headers; folder names k
 | **Slot 5** | **Thrillbillies (35.6%)** | `SARC0004` | `v2` | 2026-12-11 19:35 | 402.7 KB |
 | **Slot 4** | **Thrillbillies (35.6%)** | `SARC0003` | `v2` | 2026-12-11 19:28 | 400.6 KB |
 | **Slot 3** | **Thrillbillies (35.6%)** | `SARC0002` | `v3` | 2026-12-11 18:38 | 412.5 KB |
-| **Slot 2** | **Slam Dunk (32.7%)** | `SARC0001` | `v3` | 2026-12-11 12:50 | 390.6 KB |
-| **Slot 1** | **Behind on Payments (31.7%)** | `SARC0000` | `v2` | 2026-12-11 01:01 | 378.8 KB |
 
 ## Archived Saves (`archive/`)
 
 | Original Slot | Mission / Label | Container | Rev | Saved At | Size | Folder |
 |---|---|---|---|---|---|---|
+| **Slot 2** | **Slam Dunk (32.7%)** | `SARC0001` | `v3` | 2026-12-11 12:50 | 390.6 KB | `archive/2026-12-11_1250_SARC0001_v3_Slam-Dunk` |
+| **Slot 1** | **Behind on Payments (31.7%)** | `SARC0000` | `v2` | 2026-12-11 01:01 | 378.8 KB | `archive/2026-12-11_0101_SARC0000_v2_Behind-on-Payments` |
 | **Slot 11** | **Moses (30.7%)** | `SARC0010` | `v1` | 2026-12-11 00:46 | 378.8 KB | `archive/2026-12-11_0046_SARC0010_v1_Moses` |
 | **Slot 10** | **Girls' Trip (29.7%)** | `SARC0009` | `v1` | 2026-12-10 20:31 | 357.9 KB | `archive/2026-12-10_2031_SARC0009_v1_Girls-Trip` |
 | **Slot 12** | **What's in the Bag? (26.7%)** | `SARC0011` | `v1` | 2026-12-10 18:57 | 355.2 KB | `archive/2026-12-10_1857_SARC0011_v1_What-s-in-the-Bag` |
