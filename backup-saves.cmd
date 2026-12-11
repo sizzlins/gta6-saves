@@ -13,6 +13,10 @@ if not exist "%LIVE%\saves" (
     exit /b 1
 )
 
+echo Checking for overwritten manual saves to archive ...
+powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_SCRIPT::\r?$', 2; & ([scriptblock]::Create($s[1])) -Mode archive -LiveDir '%LIVE%' -DestDir '%DEST%'"
+if errorlevel 1 (echo Failed to archive overwritten saves; aborting before sync.& if "%NOPAUSE%"=="0" pause & exit /b 1)
+
 echo Syncing live saves from %LIVE% ...
 robocopy "%LIVE%\saves" "%DEST%\saves" /MIR /NFL /NDL /NJH /NJS /NP >nul
 if errorlevel 8 (echo Failed to sync saves.& if "%NOPAUSE%"=="0" pause & exit /b 1)
@@ -21,11 +25,12 @@ if errorlevel 8 (echo Failed to sync storage.& if "%NOPAUSE%"=="0" pause & exit 
 if exist "%LIVE%\settings.ini" copy /y "%LIVE%\settings.ini" "%DEST%\settings.ini" >nul
 if exist "%LIVE%\menu_style.ini" copy /y "%LIVE%\menu_style.ini" "%DEST%\menu_style.ini" >nul
 
-powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_README::\r?$', 2; & ([scriptblock]::Create($s[1])) '%DEST%'"
+powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_SCRIPT::\r?$', 2; & ([scriptblock]::Create($s[1])) -Mode readme -LiveDir '%LIVE%' -DestDir '%DEST%'"
 if errorlevel 1 (echo Failed to update README.md.& if "%NOPAUSE%"=="0" pause & exit /b 1)
 
 cd /d "%DEST%"
 git add -A README.md saves/ storage/ settings.ini menu_style.ini backup-saves.cmd
+if exist archive git add -A archive/
 if exist update-save-readme.ps1 git rm -f update-save-readme.ps1 >nul 2>&1
 git diff --cached --quiet && (echo No save changes to back up.& if "%NOPAUSE%"=="0" pause & exit /b 0)
 git commit -m "Save backup %DATE% %TIME%"
@@ -37,24 +42,55 @@ echo Backup pushed to https://github.com/sizzlins/gta6-saves
 if "%NOPAUSE%"=="0" pause
 exit /b 0
 
-::PS_README::
-param([string]$dataDir)
-$ErrorActionPreference = 'SilentlyContinue'
-$saveRoot = Join-Path $dataDir "saves\0009000000000001\00000000-0000-0000-0000-00007952987a"
+::PS_SCRIPT::
+param(
+    [ValidateSet('archive', 'readme')][string]$Mode,
+    [string]$LiveDir,
+    [string]$DestDir
+)
+$ErrorActionPreference = 'Stop'
+$saveRel = "saves\0009000000000001\00000000-0000-0000-0000-00007952987a"
+$destSaveRoot = Join-Path $DestDir $saveRel
+$liveSaveRoot = Join-Path $LiveDir $saveRel
+$archiveRoot  = Join-Path $DestDir "archive"
 
-$rows = @()
-Get-ChildItem $saveRoot -Directory | Sort-Object LastWriteTime -Descending | ForEach-Object {
-    $dir = $_
+function Get-LatestVerDir([string]$slotPath) {
+    Get-ChildItem -LiteralPath $slotPath -Directory | Sort-Object LastWriteTime -Descending | Select-Object -First 1
+}
+
+function Get-SaveDigest([string]$verPath) {
+    $sha = [System.Security.Cryptography.SHA256]::Create()
+    try {
+        $targets = @('0', '1') | ForEach-Object { Join-Path $verPath $_ } | Where-Object { Test-Path -LiteralPath $_ }
+        if ($targets.Count -eq 0) {
+            $targets = (Get-ChildItem -LiteralPath $verPath -File | Sort-Object Name | ForEach-Object { $_.FullName })
+        }
+        $ms = New-Object System.IO.MemoryStream
+        foreach ($p in $targets) {
+            $nameBytes = [System.Text.Encoding]::UTF8.GetBytes((Split-Path -Leaf $p) + "`0")
+            $ms.Write($nameBytes, 0, $nameBytes.Length)
+            $data = [System.IO.File]::ReadAllBytes($p)
+            $ms.Write($data, 0, $data.Length)
+        }
+        return ([BitConverter]::ToString($sha.ComputeHash($ms.ToArray())) -replace '-', '')
+    } finally {
+        $sha.Dispose()
+    }
+}
+
+function Read-SaveMeta([System.IO.DirectoryInfo]$dir) {
     $slotId = ($dir.Name -split '~')[0]
-    $ver = Get-ChildItem $dir.FullName -Directory | Sort-Object LastWriteTime -Descending | Select-Object -First 1
-    if (-not $ver) { return }
-    $files = Get-ChildItem $ver.FullName -File
+    $ver = Get-LatestVerDir $dir.FullName
+    if (-not $ver) { return $null }
+    $files = Get-ChildItem -LiteralPath $ver.FullName -File
     $sizeKB = [math]::Round(($files | Measure-Object Length -Sum).Sum / 1KB, 1)
 
     $label = $slotId
     $pctStr = ''
+    $savedTime = $dir.LastWriteTime
     $hdr = Join-Path $ver.FullName "0"
-    if (Test-Path $hdr) {
+    if (Test-Path -LiteralPath $hdr) {
+        $savedTime = (Get-Item -LiteralPath $hdr).LastWriteTime
         $bytes = [System.IO.File]::ReadAllBytes($hdr)
         # Exact ASAV header: UTF-16LE title at 0x28, f32 completion % at 0x158
         if ($bytes.Length -ge 0x160 -and $bytes[0] -eq 0x41 -and $bytes[1] -eq 0x53 -and $bytes[2] -eq 0x41 -and $bytes[3] -eq 0x56) {
@@ -84,27 +120,142 @@ Get-ChildItem $saveRoot -Directory | Sort-Object LastWriteTime -Descending | For
             elseif ($slotId -match '^SARC(\d+)$') { "Slot $([int]$matches[1] + 1)" }
             else { 'Profile' }
 
-    $rows += [PSCustomObject]@{
-        Kind    = $kind
-        Mission = "$label$pctStr"
-        Slot    = $slotId
-        Version = $ver.Name
-        SavedAt = $dir.LastWriteTime.ToString('yyyy-MM-dd HH:mm')
-        SizeKB  = "$sizeKB KB"
+    [PSCustomObject]@{
+        Kind       = $kind
+        Label      = $label
+        Mission    = "$label$pctStr"
+        Slot       = $slotId
+        Version    = $ver.Name
+        SavedAt    = $savedTime.ToString('yyyy-MM-dd HH:mm')
+        SavedAtRaw = $savedTime
+        SizeKB     = "$sizeKB KB"
     }
 }
+
+if ($Mode -eq 'archive') {
+    if (-not (Test-Path -LiteralPath $destSaveRoot)) { return }
+
+    $archivedDigests = New-Object 'System.Collections.Generic.HashSet[string]'
+    if (Test-Path -LiteralPath $archiveRoot) {
+        foreach ($entry in (Get-ChildItem -LiteralPath $archiveRoot -Directory)) {
+            foreach ($slotDir in (Get-ChildItem -LiteralPath $entry.FullName -Directory)) {
+                $v = Get-LatestVerDir $slotDir.FullName
+                if ($v) { [void]$archivedDigests.Add((Get-SaveDigest $v.FullName)) }
+            }
+        }
+    }
+
+    foreach ($destSlot in (Get-ChildItem -LiteralPath $destSaveRoot -Directory)) {
+        $slotId = ($destSlot.Name -split '~')[0]
+        if ($slotId -notmatch '^SARC(\d+)$' -or $slotId -eq 'SARC0015') { continue }
+
+        $destVer = Get-LatestVerDir $destSlot.FullName
+        if (-not $destVer) { continue }
+        $destDigest = Get-SaveDigest $destVer.FullName
+
+        $liveSlot = if (Test-Path -LiteralPath $liveSaveRoot) {
+            Get-ChildItem -LiteralPath $liveSaveRoot -Directory | Where-Object { ($_.Name -split '~')[0] -eq $slotId } | Select-Object -First 1
+        }
+        $sameAsLive = $false
+        if ($liveSlot) {
+            $liveVer = Get-LatestVerDir $liveSlot.FullName
+            if ($liveVer -and (Get-SaveDigest $liveVer.FullName) -eq $destDigest) {
+                $sameAsLive = $true
+            }
+        }
+        if ($sameAsLive -or $archivedDigests.Contains($destDigest)) { continue }
+
+        $meta = Read-SaveMeta $destSlot
+        if (-not $meta) { continue }
+        $slug = ($meta.Label -replace '[^A-Za-z0-9]+', '-').Trim('-')
+        if (-not $slug) { $slug = 'save' }
+        $baseName = "$($meta.SavedAtRaw.ToString('yyyy-MM-dd_HHmm'))_${slotId}_$($meta.Version)_$slug"
+        $folderName = $baseName
+        $n = 2
+        while (Test-Path -LiteralPath (Join-Path $archiveRoot $folderName)) {
+            $folderName = "${baseName}_$n"
+            $n++
+        }
+
+        $targetEntry = Join-Path $archiveRoot $folderName
+        New-Item -ItemType Directory -Path $targetEntry -Force | Out-Null
+        Copy-Item -LiteralPath $destSlot.FullName -Destination $targetEntry -Recurse -Force
+        [void]$archivedDigests.Add($destDigest)
+        Write-Output "Archived overwritten $($meta.Kind) ($($meta.Mission)) -> archive\$folderName"
+    }
+    return
+}
+
+# Mode -eq 'readme'
+$rows = @()
+if (Test-Path -LiteralPath $destSaveRoot) {
+    foreach ($dir in (Get-ChildItem -LiteralPath $destSaveRoot -Directory)) {
+        $m = Read-SaveMeta $dir
+        if ($m) { $rows += $m }
+    }
+    $rows = $rows | Sort-Object SavedAtRaw -Descending
+}
+
+$archivedRows = @()
+if (Test-Path -LiteralPath $archiveRoot) {
+    foreach ($entry in (Get-ChildItem -LiteralPath $archiveRoot -Directory)) {
+        $slotDir = Get-ChildItem -LiteralPath $entry.FullName -Directory | Select-Object -First 1
+        if (-not $slotDir) { continue }
+        $m = Read-SaveMeta $slotDir
+        if ($m) {
+            $archivedRows += [PSCustomObject]@{
+                Kind       = $m.Kind
+                Mission    = $m.Mission
+                Slot       = $m.Slot
+                Version    = $m.Version
+                SavedAt    = $m.SavedAt
+                SavedAtRaw = $m.SavedAtRaw
+                SizeKB     = $m.SizeKB
+                Folder     = $entry.Name
+            }
+        }
+    }
+    $archivedRows = $archivedRows | Sort-Object SavedAtRaw -Descending
+}
+
+$activeManual  = @($rows | Where-Object { $_.Kind -like 'Slot *' }).Count
+$autosaveCount = @($rows | Where-Object { $_.Kind -eq 'Autosave' }).Count
+$archivedCount = $archivedRows.Count
+$totalManual   = $activeManual + $archivedCount
 
 $md = @()
 $md += '# GTA 6 Save Backups (`7952987A`)'
 $md += ''
+if ($archivedCount -gt 0) {
+    $md += "Total: **$totalManual manual saves** ($activeManual active + $archivedCount archived) + **$autosaveCount autosave**."
+} else {
+    $md += "Total: **$activeManual manual saves** + **$autosaveCount autosave**."
+}
+$md += ''
 $md += "Last updated: $(Get-Date -Format 'yyyy-MM-dd HH:mm') (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility)."
+$md += ''
+$md += '## Active Slots (`saves/`)'
 $md += ''
 $md += '| Slot | Mission / Label | Container | Rev | Saved At | Size |'
 $md += '|---|---|---|---|---|---|'
 foreach ($r in $rows) {
     $md += "| **$($r.Kind)** | **$($r.Mission)** | ``$($r.Slot)`` | ``$($r.Version)`` | $($r.SavedAt) | $($r.SizeKB) |"
 }
+
+if ($archivedCount -gt 0) {
+    $md += ''
+    $md += '## Archived Saves (`archive/`)'
+    $md += ''
+    $md += '| Original Slot | Mission / Label | Container | Rev | Saved At | Size | Folder |'
+    $md += '|---|---|---|---|---|---|---|'
+    foreach ($a in $archivedRows) {
+        $md += "| **$($a.Kind)** | **$($a.Mission)** | ``$($a.Slot)`` | ``$($a.Version)`` | $($a.SavedAt) | $($a.SizeKB) | ``archive/$($a.Folder)`` |"
+    }
+    $md += ''
+    $md += '> To restore an archived save, copy the `SARC...` folder inside `archive/<folder>/` into `Larp\data\7952987A\saves\0009000000000001\00000000-0000-0000-0000-00007952987a\` (replacing that slot''s folder).'
+}
+
 $md += ''
 $md += '> Keep both `saves/` and `storage/` together when restoring into `Larp\data\7952987A\`.'
 
-Set-Content -Path (Join-Path $dataDir 'README.md') -Value ($md -join "`n") -Encoding UTF8
+Set-Content -Path (Join-Path $DestDir 'README.md') -Value ($md -join "`n") -Encoding UTF8
