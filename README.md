@@ -1,17 +1,24 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Total: **38 manual saves** (15 active + 23 archived) + **1 autosave**.
+Total: **45 manual saves** (15 active + 30 archived) + **1 autosave**.
 
-Last updated: 2026-12-12 23:39 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
+Last updated: 2026-12-13 12:38 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
 
 ## Active Slots (`saves/`)
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
+| **Slot 11** | **Here, Kitty Kitty (45.5%)** | `SARC0010` | `v3` | 2026-12-13 12:37 | 464.2 KB |
+| **Autosave** | **(Autosave) Here, Kitty Kitty (45.5%)** | `SARC0015` | `v1104` | 2026-12-13 12:36 | 462.6 KB |
+| **Slot 10** | **Here, Kitty Kitty (45.5%)** | `SARC0009` | `v3` | 2026-12-13 12:26 | 448.5 KB |
+| **Profile** | **Player** | `Player` | `v52` | 2026-12-13 12:00 | 2.3 KB |
+| **Slot 12** | **Here, Kitty Kitty (45.5%)** | `SARC0011` | `v3` | 2026-12-13 11:57 | 468.2 KB |
+| **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v35` | 2026-12-13 11:34 | 7.6 KB |
+| **Slot 13** | **Here, Kitty Kitty (45.5%)** | `SARC0012` | `v3` | 2026-12-13 01:20 | 465.8 KB |
+| **Slot 14** | **Here, Kitty Kitty (45.5%)** | `SARC0013` | `v5` | 2026-12-13 01:09 | 470 KB |
+| **Slot 15** | **Here, Kitty Kitty (45.5%)** | `SARC0014` | `v3` | 2026-12-13 00:38 | 459.2 KB |
+| **Slot 9** | **Here, Kitty Kitty (45.5%)** | `SARC0008` | `v3` | 2026-12-13 00:07 | 476.4 KB |
 | **Slot 8** | **Here, Kitty Kitty (45.5%)** | `SARC0007` | `v3` | 2026-12-12 23:39 | 457.2 KB |
-| **Autosave** | **(Autosave) Here, Kitty Kitty (45.5%)** | `SARC0015` | `v963` | 2026-12-12 23:38 | 457.4 KB |
-| **Profile** | **Player** | `Player` | `v43` | 2026-12-12 22:28 | 2.3 KB |
-| **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v33` | 2026-12-12 21:54 | 7.6 KB |
 | **Slot 7** | **Boobie Time (43.6%)** | `SARC0006` | `v3` | 2026-12-12 20:40 | 454.5 KB |
 | **Slot 6** | **Dubious Provenance (41.6%)** | `SARC0005` | `v3` | 2026-12-12 17:07 | 444.6 KB |
 | **Slot 5** | **Dubious Provenance (41.6%)** | `SARC0004` | `v3` | 2026-12-12 16:49 | 454 KB |
@@ -19,18 +26,18 @@ Last updated: 2026-12-12 23:39 (auto-generated from save headers; folder names k
 | **Slot 3** | **Welcome to Vice City (39.6%)** | `SARC0002` | `v4` | 2026-12-12 05:43 | 429.3 KB |
 | **Slot 2** | **Welcome to Vice City (39.6%)** | `SARC0001` | `v4` | 2026-12-12 05:06 | 429.1 KB |
 | **Slot 1** | **Welcome to Vice City (39.6%)** | `SARC0000` | `v3` | 2026-12-12 04:52 | 428.4 KB |
-| **Slot 11** | **Welcome to Vice City (39.6%)** | `SARC0010` | `v2` | 2026-12-12 03:26 | 428.6 KB |
-| **Slot 10** | **Twist Wrist, Smash, Grab (37.6%)** | `SARC0009` | `v2` | 2026-12-12 02:50 | 441.2 KB |
-| **Slot 12** | **Twist Wrist, Smash, Grab (37.6%)** | `SARC0011` | `v2` | 2026-12-12 02:43 | 436.5 KB |
-| **Slot 13** | **Twist Wrist, Smash, Grab (37.6%)** | `SARC0012` | `v2` | 2026-12-12 02:29 | 434.9 KB |
-| **Slot 14** | **Afternoon Delight (36.6%)** | `SARC0013` | `v4` | 2026-12-12 02:12 | 433.2 KB |
-| **Slot 15** | **Afternoon Delight (36.6%)** | `SARC0014` | `v2` | 2026-12-12 01:14 | 425.2 KB |
-| **Slot 9** | **Afternoon Delight (36.6%)** | `SARC0008` | `v2` | 2026-12-12 00:46 | 426.8 KB |
 
 ## Archived Saves (`archive/`)
 
 | Original Slot | Mission / Label | Container | Rev | Saved At | Size | Folder |
 |---|---|---|---|---|---|---|
+| **Slot 11** | **Welcome to Vice City (39.6%)** | `SARC0010` | `v2` | 2026-12-12 03:26 | 428.6 KB | `archive/2026-12-12_0326_SARC0010_v2_Welcome-to-Vice-City` |
+| **Slot 10** | **Twist Wrist, Smash, Grab (37.6%)** | `SARC0009` | `v2` | 2026-12-12 02:50 | 441.2 KB | `archive/2026-12-12_0250_SARC0009_v2_Twist-Wrist-Smash-Grab` |
+| **Slot 12** | **Twist Wrist, Smash, Grab (37.6%)** | `SARC0011` | `v2` | 2026-12-12 02:43 | 436.5 KB | `archive/2026-12-12_0243_SARC0011_v2_Twist-Wrist-Smash-Grab` |
+| **Slot 13** | **Twist Wrist, Smash, Grab (37.6%)** | `SARC0012` | `v2` | 2026-12-12 02:29 | 434.9 KB | `archive/2026-12-12_0229_SARC0012_v2_Twist-Wrist-Smash-Grab` |
+| **Slot 14** | **Afternoon Delight (36.6%)** | `SARC0013` | `v4` | 2026-12-12 02:12 | 433.2 KB | `archive/2026-12-12_0212_SARC0013_v4_Afternoon-Delight` |
+| **Slot 15** | **Afternoon Delight (36.6%)** | `SARC0014` | `v2` | 2026-12-12 01:14 | 425.2 KB | `archive/2026-12-12_0114_SARC0014_v2_Afternoon-Delight` |
+| **Slot 9** | **Afternoon Delight (36.6%)** | `SARC0008` | `v2` | 2026-12-12 00:46 | 426.8 KB | `archive/2026-12-12_0046_SARC0008_v2_Afternoon-Delight` |
 | **Slot 8** | **Afternoon Delight (36.6%)** | `SARC0007` | `v2` | 2026-12-12 00:06 | 413.7 KB | `archive/2026-12-12_0006_SARC0007_v2_Afternoon-Delight` |
 | **Slot 7** | **Afternoon Delight (36.6%)** | `SARC0006` | `v2` | 2026-12-11 21:21 | 420.6 KB | `archive/2026-12-11_2121_SARC0006_v2_Afternoon-Delight` |
 | **Slot 6** | **Afternoon Delight (36.6%)** | `SARC0005` | `v2` | 2026-12-11 20:50 | 418.4 KB | `archive/2026-12-11_2050_SARC0005_v2_Afternoon-Delight` |
