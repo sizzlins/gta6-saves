@@ -1,17 +1,20 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Total: **45 manual saves** (15 active + 30 archived) + **1 autosave**.
+Total: **48 manual saves** (15 active + 33 archived) + **1 autosave**.
 
-Last updated: 2026-12-13 12:38 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
+Last updated: 2026-12-13 18:00 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
 
 ## Active Slots (`saves/`)
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
+| **Slot 3** | **First Impressions (49.5%)** | `SARC0002` | `v6` | 2026-12-13 18:00 | 499.1 KB |
+| **Autosave** | **(Autosave) First Impressions (49.5%)** | `SARC0015` | `v1232` | 2026-12-13 17:59 | 498.9 KB |
+| **Profile** | **Player** | `Player` | `v55` | 2026-12-13 15:36 | 2.3 KB |
+| **Slot 2** | **Mami Knows Best (46.5%)** | `SARC0001` | `v5` | 2026-12-13 13:56 | 460 KB |
+| **Slot 1** | **Mami Knows Best (46.5%)** | `SARC0000` | `v4` | 2026-12-13 13:41 | 472.3 KB |
 | **Slot 11** | **Here, Kitty Kitty (45.5%)** | `SARC0010` | `v3` | 2026-12-13 12:37 | 464.2 KB |
-| **Autosave** | **(Autosave) Here, Kitty Kitty (45.5%)** | `SARC0015` | `v1104` | 2026-12-13 12:36 | 462.6 KB |
 | **Slot 10** | **Here, Kitty Kitty (45.5%)** | `SARC0009` | `v3` | 2026-12-13 12:26 | 448.5 KB |
-| **Profile** | **Player** | `Player` | `v52` | 2026-12-13 12:00 | 2.3 KB |
 | **Slot 12** | **Here, Kitty Kitty (45.5%)** | `SARC0011` | `v3` | 2026-12-13 11:57 | 468.2 KB |
 | **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v35` | 2026-12-13 11:34 | 7.6 KB |
 | **Slot 13** | **Here, Kitty Kitty (45.5%)** | `SARC0012` | `v3` | 2026-12-13 01:20 | 465.8 KB |
@@ -23,14 +26,14 @@ Last updated: 2026-12-13 12:38 (auto-generated from save headers; folder names k
 | **Slot 6** | **Dubious Provenance (41.6%)** | `SARC0005` | `v3` | 2026-12-12 17:07 | 444.6 KB |
 | **Slot 5** | **Dubious Provenance (41.6%)** | `SARC0004` | `v3` | 2026-12-12 16:49 | 454 KB |
 | **Slot 4** | **Dubious Provenance (41.6%)** | `SARC0003` | `v3` | 2026-12-12 16:20 | 446.9 KB |
-| **Slot 3** | **Welcome to Vice City (39.6%)** | `SARC0002` | `v4` | 2026-12-12 05:43 | 429.3 KB |
-| **Slot 2** | **Welcome to Vice City (39.6%)** | `SARC0001` | `v4` | 2026-12-12 05:06 | 429.1 KB |
-| **Slot 1** | **Welcome to Vice City (39.6%)** | `SARC0000` | `v3` | 2026-12-12 04:52 | 428.4 KB |
 
 ## Archived Saves (`archive/`)
 
 | Original Slot | Mission / Label | Container | Rev | Saved At | Size | Folder |
 |---|---|---|---|---|---|---|
+| **Slot 3** | **Welcome to Vice City (39.6%)** | `SARC0002` | `v4` | 2026-12-12 05:43 | 429.3 KB | `archive/2026-12-12_0543_SARC0002_v4_Welcome-to-Vice-City` |
+| **Slot 2** | **Welcome to Vice City (39.6%)** | `SARC0001` | `v4` | 2026-12-12 05:06 | 429.1 KB | `archive/2026-12-12_0506_SARC0001_v4_Welcome-to-Vice-City` |
+| **Slot 1** | **Welcome to Vice City (39.6%)** | `SARC0000` | `v3` | 2026-12-12 04:52 | 428.4 KB | `archive/2026-12-12_0452_SARC0000_v3_Welcome-to-Vice-City` |
 | **Slot 11** | **Welcome to Vice City (39.6%)** | `SARC0010` | `v2` | 2026-12-12 03:26 | 428.6 KB | `archive/2026-12-12_0326_SARC0010_v2_Welcome-to-Vice-City` |
 | **Slot 10** | **Twist Wrist, Smash, Grab (37.6%)** | `SARC0009` | `v2` | 2026-12-12 02:50 | 441.2 KB | `archive/2026-12-12_0250_SARC0009_v2_Twist-Wrist-Smash-Grab` |
 | **Slot 12** | **Twist Wrist, Smash, Grab (37.6%)** | `SARC0011` | `v2` | 2026-12-12 02:43 | 436.5 KB | `archive/2026-12-12_0243_SARC0011_v2_Twist-Wrist-Smash-Grab` |
