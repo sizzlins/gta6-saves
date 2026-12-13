@@ -1,16 +1,19 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Total: **48 manual saves** (15 active + 33 archived) + **1 autosave**.
+Total: **51 manual saves** (15 active + 36 archived) + **1 autosave**.
 
-Last updated: 2026-12-13 18:00 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
+Last updated: 2026-12-14 03:59 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
 
 ## Active Slots (`saves/`)
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
+| **Slot 6** | **First Impressions (49.5%)** | `SARC0005` | `v4` | 2026-12-13 23:12 | 504.7 KB |
+| **Autosave** | **(Autosave) First Impressions (49.5%)** | `SARC0015` | `v1343` | 2026-12-13 23:11 | 504.8 KB |
+| **Slot 5** | **First Impressions (49.5%)** | `SARC0004` | `v4` | 2026-12-13 22:06 | 488.7 KB |
+| **Profile** | **Player** | `Player` | `v59` | 2026-12-13 21:12 | 2.3 KB |
+| **Slot 4** | **First Impressions (49.5%)** | `SARC0003` | `v4` | 2026-12-13 21:11 | 474.9 KB |
 | **Slot 3** | **First Impressions (49.5%)** | `SARC0002` | `v6` | 2026-12-13 18:00 | 499.1 KB |
-| **Autosave** | **(Autosave) First Impressions (49.5%)** | `SARC0015` | `v1232` | 2026-12-13 17:59 | 498.9 KB |
-| **Profile** | **Player** | `Player` | `v55` | 2026-12-13 15:36 | 2.3 KB |
 | **Slot 2** | **Mami Knows Best (46.5%)** | `SARC0001` | `v5` | 2026-12-13 13:56 | 460 KB |
 | **Slot 1** | **Mami Knows Best (46.5%)** | `SARC0000` | `v4` | 2026-12-13 13:41 | 472.3 KB |
 | **Slot 11** | **Here, Kitty Kitty (45.5%)** | `SARC0010` | `v3` | 2026-12-13 12:37 | 464.2 KB |
@@ -23,14 +26,14 @@ Last updated: 2026-12-13 18:00 (auto-generated from save headers; folder names k
 | **Slot 9** | **Here, Kitty Kitty (45.5%)** | `SARC0008` | `v3` | 2026-12-13 00:07 | 476.4 KB |
 | **Slot 8** | **Here, Kitty Kitty (45.5%)** | `SARC0007` | `v3` | 2026-12-12 23:39 | 457.2 KB |
 | **Slot 7** | **Boobie Time (43.6%)** | `SARC0006` | `v3` | 2026-12-12 20:40 | 454.5 KB |
-| **Slot 6** | **Dubious Provenance (41.6%)** | `SARC0005` | `v3` | 2026-12-12 17:07 | 444.6 KB |
-| **Slot 5** | **Dubious Provenance (41.6%)** | `SARC0004` | `v3` | 2026-12-12 16:49 | 454 KB |
-| **Slot 4** | **Dubious Provenance (41.6%)** | `SARC0003` | `v3` | 2026-12-12 16:20 | 446.9 KB |
 
 ## Archived Saves (`archive/`)
 
 | Original Slot | Mission / Label | Container | Rev | Saved At | Size | Folder |
 |---|---|---|---|---|---|---|
+| **Slot 6** | **Dubious Provenance (41.6%)** | `SARC0005` | `v3` | 2026-12-12 17:07 | 444.6 KB | `archive/2026-12-12_1707_SARC0005_v3_Dubious-Provenance` |
+| **Slot 5** | **Dubious Provenance (41.6%)** | `SARC0004` | `v3` | 2026-12-12 16:49 | 454 KB | `archive/2026-12-12_1649_SARC0004_v3_Dubious-Provenance` |
+| **Slot 4** | **Dubious Provenance (41.6%)** | `SARC0003` | `v3` | 2026-12-12 16:20 | 446.9 KB | `archive/2026-12-12_1620_SARC0003_v3_Dubious-Provenance` |
 | **Slot 3** | **Welcome to Vice City (39.6%)** | `SARC0002` | `v4` | 2026-12-12 05:43 | 429.3 KB | `archive/2026-12-12_0543_SARC0002_v4_Welcome-to-Vice-City` |
 | **Slot 2** | **Welcome to Vice City (39.6%)** | `SARC0001` | `v4` | 2026-12-12 05:06 | 429.1 KB | `archive/2026-12-12_0506_SARC0001_v4_Welcome-to-Vice-City` |
 | **Slot 1** | **Welcome to Vice City (39.6%)** | `SARC0000` | `v3` | 2026-12-12 04:52 | 428.4 KB | `archive/2026-12-12_0452_SARC0000_v3_Welcome-to-Vice-City` |
