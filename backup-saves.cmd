@@ -4,6 +4,8 @@ set "PATH=C:\Users\LOQ\tools\git\cmd;%PATH%"
 set "LIVE=D:\Games\Larp\data\7952987A"
 set "DEST=%~dp0"
 if "%DEST:~-1%"=="\" set "DEST=%DEST:~0,-1%"
+set "VLIVE=C:\Games\Vodka\data\7952987A"
+set "VDEST=%DEST%\vodka"
 set "NOPAUSE=0"
 if /i "%~1"=="--nopause" set "NOPAUSE=1"
 
@@ -28,8 +30,24 @@ if exist "%LIVE%\menu_style.ini" copy /y "%LIVE%\menu_style.ini" "%DEST%\menu_st
 powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_SCRIPT::\r?$', 2; & ([scriptblock]::Create($s[1])) -Mode readme -LiveDir '%LIVE%' -DestDir '%DEST%'"
 if errorlevel 1 (echo Failed to update README.md.& if "%NOPAUSE%"=="0" pause & exit /b 1)
 
+if exist "%VLIVE%\saves" (
+    echo Checking for overwritten Vodka manual saves to archive ...
+    powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_SCRIPT::\r?$', 2; & ([scriptblock]::Create($s[1])) -Mode archive -LiveDir '%VLIVE%' -DestDir '%VDEST%' -Label 'Vodka'"
+    if errorlevel 1 (echo Failed to archive overwritten Vodka saves.& if "%NOPAUSE%"=="0" pause & exit /b 1)
+    echo Syncing Vodka saves from %VLIVE% ...
+    robocopy "%VLIVE%\saves" "%VDEST%\saves" /MIR /NFL /NDL /NJH /NJS /NP >nul
+    if errorlevel 8 (echo Failed to sync Vodka saves.& if "%NOPAUSE%"=="0" pause & exit /b 1)
+    if exist "%VLIVE%\storage" robocopy "%VLIVE%\storage" "%VDEST%\storage" /MIR /NFL /NDL /NJH /NJS /NP >nul
+    if exist "%VLIVE%\settings.ini" copy /y "%VLIVE%\settings.ini" "%VDEST%\settings.ini" >nul
+    if exist "%VLIVE%\menu_style.ini" copy /y "%VLIVE%\menu_style.ini" "%VDEST%\menu_style.ini" >nul
+    powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_SCRIPT::\r?$', 2; & ([scriptblock]::Create($s[1])) -Mode readme -LiveDir '%VLIVE%' -DestDir '%VDEST%' -Label 'Vodka'"
+    if errorlevel 1 (echo Failed to update Vodka README.md.& if "%NOPAUSE%"=="0" pause & exit /b 1)
+) else (
+    echo Vodka save folder not found, skipping: %VLIVE%
+)
+
 cd /d "%DEST%"
-git add -A README.md saves/ storage/ settings.ini menu_style.ini backup-saves.cmd
+git add -A README.md saves/ storage/ settings.ini menu_style.ini vodka/ backup-saves.cmd
 if exist archive git add -A archive/
 if exist update-save-readme.ps1 git rm -f update-save-readme.ps1 >nul 2>&1
 git diff --cached --quiet && (echo No save changes to back up.& if "%NOPAUSE%"=="0" pause & exit /b 0)
@@ -46,7 +64,8 @@ exit /b 0
 param(
     [ValidateSet('archive', 'readme')][string]$Mode,
     [string]$LiveDir,
-    [string]$DestDir
+    [string]$DestDir,
+    [string]$Label = 'Larp'
 )
 $ErrorActionPreference = 'Stop'
 $saveRel = "saves\0009000000000001\00000000-0000-0000-0000-00007952987a"
@@ -252,10 +271,10 @@ if ($archivedCount -gt 0) {
         $md += "| **$($a.Kind)** | **$($a.Mission)** | ``$($a.Slot)`` | ``$($a.Version)`` | $($a.SavedAt) | $($a.SizeKB) | ``archive/$($a.Folder)`` |"
     }
     $md += ''
-    $md += '> To restore an archived save, copy the `SARC...` folder inside `archive/<folder>/` into `Larp\data\7952987A\saves\0009000000000001\00000000-0000-0000-0000-00007952987a\` (replacing that slot''s folder).'
+    $md += "> To restore an archived save, copy the ``SARC...`` folder inside ``archive/<folder>/`` into ``$Label\data\7952987A\saves\0009000000000001\00000000-0000-0000-0000-00007952987a\`` (replacing that slot's folder)."
 }
 
 $md += ''
-$md += '> Keep both `saves/` and `storage/` together when restoring into `Larp\data\7952987A\`.'
+$md += "> Keep both ``saves/`` and ``storage/`` together when restoring into ``$Label\data\7952987A\``."
 
 Set-Content -Path (Join-Path $DestDir 'README.md') -Value ($md -join "`n") -Encoding UTF8

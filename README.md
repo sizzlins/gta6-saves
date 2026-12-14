@@ -2,16 +2,16 @@
 
 Total: **51 manual saves** (15 active + 36 archived) + **1 autosave**.
 
-Last updated: 2026-12-14 03:59 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
+Last updated: 2026-12-14 19:38 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
 
 ## Active Slots (`saves/`)
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
+| **Profile** | **Player** | `Player` | `v60` | 2026-12-14 18:13 | 2.3 KB |
 | **Slot 6** | **First Impressions (49.5%)** | `SARC0005` | `v4` | 2026-12-13 23:12 | 504.7 KB |
 | **Autosave** | **(Autosave) First Impressions (49.5%)** | `SARC0015` | `v1343` | 2026-12-13 23:11 | 504.8 KB |
 | **Slot 5** | **First Impressions (49.5%)** | `SARC0004` | `v4` | 2026-12-13 22:06 | 488.7 KB |
-| **Profile** | **Player** | `Player` | `v59` | 2026-12-13 21:12 | 2.3 KB |
 | **Slot 4** | **First Impressions (49.5%)** | `SARC0003` | `v4` | 2026-12-13 21:11 | 474.9 KB |
 | **Slot 3** | **First Impressions (49.5%)** | `SARC0002` | `v6` | 2026-12-13 18:00 | 499.1 KB |
 | **Slot 2** | **Mami Knows Best (46.5%)** | `SARC0001` | `v5` | 2026-12-13 13:56 | 460 KB |
