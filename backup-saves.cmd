@@ -6,6 +6,8 @@ set "DEST=%~dp0"
 if "%DEST:~-1%"=="\" set "DEST=%DEST:~0,-1%"
 set "VLIVE=C:\Games\Vodka\data\7952987A"
 set "VDEST=%DEST%\vodka"
+set "LPHOTOS=%USERPROFILE%\Pictures\GTA6-Photos-LarpCity"
+set "VPHOTOS=%USERPROFILE%\Pictures\GTA6-Photos-VODKA"
 set "NOPAUSE=0"
 if /i "%~1"=="--nopause" set "NOPAUSE=1"
 
@@ -46,19 +48,30 @@ if exist "%VLIVE%\saves" (
     echo Vodka save folder not found, skipping: %VLIVE%
 )
 
-if exist "%USERPROFILE%\Pictures\GTA6-Photos-LarpCity" (
+if exist "%LIVE%\storage" (
+    echo Exporting new LarpCity camera photos ...
+    powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_SCRIPT::\r?$', 2; & ([scriptblock]::Create($s[1])) -Mode photos -LiveDir '%LIVE%' -DestDir '%LPHOTOS%'"
+    if errorlevel 1 echo Warning: LarpCity camera photo export failed; existing photos will still be backed up.
+)
+if exist "%VLIVE%\storage" (
+    echo Exporting new Vodka camera photos ...
+    powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_SCRIPT::\r?$', 2; & ([scriptblock]::Create($s[1])) -Mode photos -LiveDir '%VLIVE%' -DestDir '%VPHOTOS%'"
+    if errorlevel 1 echo Warning: Vodka camera photo export failed; existing photos will still be backed up.
+)
+
+if exist "%LPHOTOS%" (
     echo Syncing LarpCity camera photos ...
     if not exist "%DEST%\photos\LarpCity" mkdir "%DEST%\photos\LarpCity"
-    robocopy "%USERPROFILE%\Pictures\GTA6-Photos-LarpCity" "%DEST%\photos\LarpCity" /E /NFL /NDL /NJH /NJS /NP >nul
+    robocopy "%LPHOTOS%" "%DEST%\photos\LarpCity" /E /NFL /NDL /NJH /NJS /NP >nul
     if errorlevel 8 (echo Failed to sync LarpCity camera photos.& if "%NOPAUSE%"=="0" pause & exit /b 1)
 ) else (
     echo LarpCity camera photos folder not found, skipping
 )
 
-if exist "%USERPROFILE%\Pictures\GTA6-Photos-VODKA" (
+if exist "%VPHOTOS%" (
     echo Syncing Vodka camera photos ...
     if not exist "%DEST%\photos\Vodka" mkdir "%DEST%\photos\Vodka"
-    robocopy "%USERPROFILE%\Pictures\GTA6-Photos-VODKA" "%DEST%\photos\Vodka" /E /NFL /NDL /NJH /NJS /NP >nul
+    robocopy "%VPHOTOS%" "%DEST%\photos\Vodka" /E /NFL /NDL /NJH /NJS /NP >nul
     if errorlevel 8 (echo Failed to sync Vodka camera photos.& if "%NOPAUSE%"=="0" pause & exit /b 1)
 ) else (
     echo Vodka camera photos folder not found, skipping
@@ -81,7 +94,7 @@ exit /b 0
 
 ::PS_SCRIPT::
 param(
-    [ValidateSet('archive', 'readme')][string]$Mode,
+    [ValidateSet('archive', 'readme', 'photos')][string]$Mode,
     [string]$LiveDir,
     [string]$DestDir,
     [string]$Label = 'Larp'
@@ -91,6 +104,57 @@ $saveRel = "saves\0009000000000001\00000000-0000-0000-0000-00007952987a"
 $destSaveRoot = Join-Path $DestDir $saveRel
 $liveSaveRoot = Join-Path $LiveDir $saveRel
 $archiveRoot  = Join-Path $DestDir "archive"
+
+if ($Mode -eq 'photos') {
+    Add-Type -AssemblyName System.Drawing
+    $storage = Join-Path $LiveDir 'storage'
+    if (-not (Test-Path -LiteralPath $storage)) { return }
+    if (-not (Test-Path -LiteralPath $DestDir)) {
+        New-Item -ItemType Directory -Path $DestDir -Force | Out-Null
+    }
+    $existing = New-Object 'System.Collections.Generic.HashSet[string]'
+    foreach ($photo in (Get-ChildItem -LiteralPath $DestDir -File -ErrorAction SilentlyContinue)) {
+        $base = [System.IO.Path]::GetFileNameWithoutExtension($photo.Name)
+        $id = $base.Substring($base.LastIndexOf('-') + 1)
+        [void]$existing.Add($id)
+    }
+    $exported = 0
+    foreach ($f in (Get-ChildItem -LiteralPath $storage -File -ErrorAction SilentlyContinue | Where-Object { $_.Name -match '^GA41[12]_\d+$' })) {
+        if ($existing.Contains($f.Name)) { continue }
+        $out = Join-Path $DestDir ($f.LastWriteTime.ToString('yyyy-MM-dd_HHmmss') + '-' + $f.Name + '.png')
+        try {
+            $bytes = [System.IO.File]::ReadAllBytes($f.FullName)
+            $limit = [Math]::Min($bytes.Length - 2, 4096)
+            $start = -1
+            for ($i = 0; $i -lt $limit; $i++) {
+                if ($bytes[$i] -eq 0xFF -and $bytes[$i + 1] -eq 0xD8 -and $bytes[$i + 2] -eq 0xFF) { $start = $i; break }
+            }
+            if ($start -lt 0) { continue }
+            $end = -1
+            for ($i = $bytes.Length - 2; $i -gt $start; $i--) {
+                if ($bytes[$i] -eq 0xFF -and $bytes[$i + 1] -eq 0xD9) { $end = $i; break }
+            }
+            if ($end -le $start) { continue }
+            $len = $end + 2 - $start
+            $jpeg = New-Object byte[] $len
+            [Array]::Copy($bytes, $start, $jpeg, 0, $len)
+            $tmp = $out + '.tmp'
+            if (Test-Path -LiteralPath $tmp) { Remove-Item -LiteralPath $tmp -Force }
+            $ms = New-Object System.IO.MemoryStream(,$jpeg)
+            try {
+                $img = [System.Drawing.Image]::FromStream($ms)
+                try { $img.Save($tmp, [System.Drawing.Imaging.ImageFormat]::Png) } finally { $img.Dispose() }
+            } finally { $ms.Dispose() }
+            Move-Item -LiteralPath $tmp -Destination $out -Force
+            [void]$existing.Add($f.Name)
+            $exported++
+        } catch {
+            Write-Output "Skipped photo $($f.Name): $($_.Exception.Message)"
+        }
+    }
+    if ($exported -gt 0) { Write-Output "Exported $exported new camera photo(s) to $DestDir" }
+    return
+}
 
 function Get-LatestVerDir([string]$slotPath) {
     Get-ChildItem -LiteralPath $slotPath -Directory | Sort-Object LastWriteTime -Descending | Select-Object -First 1

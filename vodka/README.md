@@ -2,7 +2,7 @@
 
 Total: **25 manual saves** (15 active + 10 archived) + **1 autosave**.
 
-Last updated: 2026-12-16 04:57 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
+Last updated: 2026-12-16 05:01 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
 
 ## Active Slots (`saves/`)
 
