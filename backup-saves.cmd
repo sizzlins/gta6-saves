@@ -46,9 +46,28 @@ if exist "%VLIVE%\saves" (
     echo Vodka save folder not found, skipping: %VLIVE%
 )
 
+if exist "%USERPROFILE%\Pictures\GTA6-Photos-LarpCity" (
+    echo Syncing LarpCity camera photos ...
+    if not exist "%DEST%\photos\LarpCity" mkdir "%DEST%\photos\LarpCity"
+    robocopy "%USERPROFILE%\Pictures\GTA6-Photos-LarpCity" "%DEST%\photos\LarpCity" /E /NFL /NDL /NJH /NJS /NP >nul
+    if errorlevel 8 (echo Failed to sync LarpCity camera photos.& if "%NOPAUSE%"=="0" pause & exit /b 1)
+) else (
+    echo LarpCity camera photos folder not found, skipping
+)
+
+if exist "%USERPROFILE%\Pictures\GTA6-Photos-VODKA" (
+    echo Syncing Vodka camera photos ...
+    if not exist "%DEST%\photos\Vodka" mkdir "%DEST%\photos\Vodka"
+    robocopy "%USERPROFILE%\Pictures\GTA6-Photos-VODKA" "%DEST%\photos\Vodka" /E /NFL /NDL /NJH /NJS /NP >nul
+    if errorlevel 8 (echo Failed to sync Vodka camera photos.& if "%NOPAUSE%"=="0" pause & exit /b 1)
+) else (
+    echo Vodka camera photos folder not found, skipping
+)
+
 cd /d "%DEST%"
 git add -A README.md saves/ storage/ settings.ini menu_style.ini vodka/ backup-saves.cmd
 if exist archive git add -A archive/
+if exist photos git add -A photos/
 if exist update-save-readme.ps1 git rm -f update-save-readme.ps1 >nul 2>&1
 git diff --cached --quiet && (echo No save changes to back up.& if "%NOPAUSE%"=="0" pause & exit /b 0)
 git commit -m "Save backup %DATE% %TIME%"
