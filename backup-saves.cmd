@@ -106,7 +106,6 @@ $liveSaveRoot = Join-Path $LiveDir $saveRel
 $archiveRoot  = Join-Path $DestDir "archive"
 
 if ($Mode -eq 'photos') {
-    Add-Type -AssemblyName System.Drawing
     $storage = Join-Path $LiveDir 'storage'
     if (-not (Test-Path -LiteralPath $storage)) { return }
     if (-not (Test-Path -LiteralPath $DestDir)) {
@@ -119,40 +118,37 @@ if ($Mode -eq 'photos') {
         [void]$existing.Add($id)
     }
     $exported = 0
+    $skipped = 0
     foreach ($f in (Get-ChildItem -LiteralPath $storage -File -ErrorAction SilentlyContinue | Where-Object { $_.Name -match '^GA41[12]_\d+$' })) {
         if ($existing.Contains($f.Name)) { continue }
-        $out = Join-Path $DestDir ($f.LastWriteTime.ToString('yyyy-MM-dd_HHmmss') + '-' + $f.Name + '.png')
+        $out = Join-Path $DestDir ($f.LastWriteTime.ToString('yyyy-MM-dd_HHmmss') + '-' + $f.Name + '.jpg')
         try {
             $bytes = [System.IO.File]::ReadAllBytes($f.FullName)
-            $limit = [Math]::Min($bytes.Length - 2, 4096)
             $start = -1
-            for ($i = 0; $i -lt $limit; $i++) {
+            for ($i = 0; $i -lt $bytes.Length - 2; $i++) {
                 if ($bytes[$i] -eq 0xFF -and $bytes[$i + 1] -eq 0xD8 -and $bytes[$i + 2] -eq 0xFF) { $start = $i; break }
             }
-            if ($start -lt 0) { continue }
+            if ($start -lt 0) { Write-Output "Skipped photo $($f.Name): no JPEG start"; $skipped++; continue }
             $end = -1
             for ($i = $bytes.Length - 2; $i -gt $start; $i--) {
                 if ($bytes[$i] -eq 0xFF -and $bytes[$i + 1] -eq 0xD9) { $end = $i; break }
             }
-            if ($end -le $start) { continue }
+            if ($end -le $start) { Write-Output "Skipped photo $($f.Name): no JPEG end"; $skipped++; continue }
             $len = $end + 2 - $start
             $jpeg = New-Object byte[] $len
             [Array]::Copy($bytes, $start, $jpeg, 0, $len)
             $tmp = $out + '.tmp'
-            if (Test-Path -LiteralPath $tmp) { Remove-Item -LiteralPath $tmp -Force }
-            $ms = New-Object System.IO.MemoryStream(,$jpeg)
-            try {
-                $img = [System.Drawing.Image]::FromStream($ms)
-                try { $img.Save($tmp, [System.Drawing.Imaging.ImageFormat]::Png) } finally { $img.Dispose() }
-            } finally { $ms.Dispose() }
+            [System.IO.File]::WriteAllBytes($tmp, $jpeg)
             Move-Item -LiteralPath $tmp -Destination $out -Force
             [void]$existing.Add($f.Name)
             $exported++
         } catch {
             Write-Output "Skipped photo $($f.Name): $($_.Exception.Message)"
+            $skipped++
         }
     }
     if ($exported -gt 0) { Write-Output "Exported $exported new camera photo(s) to $DestDir" }
+    if ($skipped -gt 0) { exit 1 }
     return
 }
 
