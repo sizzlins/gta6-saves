@@ -1,0 +1,9 @@
+{
+  "Enabled": true,
+  "Info": {
+    "CoreDeltaMhz": 75,
+    "MemoryDeltaMhz": 200,
+    "VoltageLockMv": 0,
+    "VoltageCapMv": 0
+  }
+}
