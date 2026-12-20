@@ -1,18 +1,24 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Total: **45 manual saves** (15 active + 30 archived) + **1 autosave**.
+Total: **52 manual saves** (15 active + 37 archived) + **1 autosave**.
 
-Last updated: 2026-12-18 22:28 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
+Last updated: 2026-12-20 22:11 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
 
 ## Active Slots (`saves/`)
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
-| **Slot 14** | **The Cartel Heist (66.3%)** | `SARC0013` | `v8` | 2026-12-18 22:28 | 591.2 KB |
-| **Autosave** | **(Autosave) The Cartel Heist (66.3%)** | `SARC0015` | `v1411` | 2026-12-18 22:27 | 592.1 KB |
-| **Profile** | **Player** | `Player` | `v107` | 2026-12-18 22:11 | 2.3 KB |
-| **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v48` | 2026-12-18 22:11 | 7.5 KB |
-| **Slot 15** | **Bricked Up (65.3%)** | `SARC0014` | `v6` | 2026-12-18 21:19 | 587.6 KB |
+| **Slot 14** | **The Cartel Heist (66.3%)** | `SARC0013` | `v12` | 2026-12-20 22:09 | 591.2 KB |
+| **Slot 13** | **Lawyer Up (71.3%)** | `SARC0012` | `v10` | 2026-12-20 22:09 | 626.9 KB |
+| **Slot 15** | **Party Hard (73.3%)** | `SARC0014` | `v10` | 2026-12-20 22:06 | 623 KB |
+| **Autosave** | **(Autosave) Party Hard (73.3%)** | `SARC0015` | `v1691` | 2026-12-20 22:05 | 623 KB |
+| **Profile** | **Player** | `Player` | `v133` | 2026-12-20 22:02 | 2.3 KB |
+| **Slot 2** | **Party Hard (73.3%)** | `SARC0001` | `v8` | 2026-12-20 11:03 | 621.4 KB |
+| **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v54` | 2026-12-20 10:28 | 7.5 KB |
+| **Slot 1** | **Party Hard (73.3%)** | `SARC0000` | `v7` | 2026-12-20 00:09 | 628.8 KB |
+| **Slot 11** | **Lawyer Up (71.3%)** | `SARC0010` | `v6` | 2026-12-19 21:52 | 608.2 KB |
+| **Slot 10** | **Lawyer Up (71.3%)** | `SARC0009` | `v6` | 2026-12-19 20:43 | 607.7 KB |
+| **Slot 12** | **Lawyer Up (71.3%)** | `SARC0011` | `v6` | 2026-12-19 17:57 | 615.7 KB |
 | **Slot 9** | **Hidden Charges (64.3%)** | `SARC0008` | `v6` | 2026-12-18 20:41 | 584.4 KB |
 | **Slot 8** | **Hidden Charges (64.3%)** | `SARC0007` | `v6` | 2026-12-18 20:35 | 576.9 KB |
 | **Slot 7** | **Hidden Charges (64.3%)** | `SARC0006` | `v6` | 2026-12-18 20:26 | 592 KB |
@@ -20,17 +26,18 @@ Last updated: 2026-12-18 22:28 (auto-generated from save headers; folder names k
 | **Slot 5** | **The Missing Link (60.4%)** | `SARC0004` | `v6` | 2026-12-18 14:03 | 589.6 KB |
 | **Slot 4** | **Safe Word (59.4%)** | `SARC0003` | `v6` | 2026-12-18 13:22 | 565.2 KB |
 | **Slot 3** | **Company Property (58.4%)** | `SARC0002` | `v8` | 2026-12-18 02:41 | 590.8 KB |
-| **Slot 2** | **Company Property (58.4%)** | `SARC0001` | `v7` | 2026-12-18 01:43 | 582.7 KB |
-| **Slot 1** | **Spin on This (57.4%)** | `SARC0000` | `v6` | 2026-12-17 21:16 | 583.1 KB |
-| **Slot 11** | **Spin on This (57.4%)** | `SARC0010` | `v5` | 2026-12-17 21:12 | 586.1 KB |
-| **Slot 10** | **Security Expert (56.4%)** | `SARC0009` | `v5` | 2026-12-17 18:58 | 570.4 KB |
-| **Slot 12** | **Credit Check (53.5%)** | `SARC0011` | `v5` | 2026-12-17 15:28 | 570.7 KB |
-| **Slot 13** | **Dubious Provenance (51.5%)** | `SARC0012` | `v5` | 2026-12-17 12:30 | 566.5 KB |
 
 ## Archived Saves (`archive/`)
 
 | Original Slot | Mission / Label | Container | Rev | Saved At | Size | Folder |
 |---|---|---|---|---|---|---|
+| **Slot 15** | **Bricked Up (65.3%)** | `SARC0014` | `v6` | 2026-12-18 21:19 | 587.6 KB | `archive/2026-12-18_2119_SARC0014_v6_Bricked-Up` |
+| **Slot 2** | **Company Property (58.4%)** | `SARC0001` | `v7` | 2026-12-18 01:43 | 582.7 KB | `archive/2026-12-18_0143_SARC0001_v7_Company-Property` |
+| **Slot 1** | **Spin on This (57.4%)** | `SARC0000` | `v6` | 2026-12-17 21:16 | 583.1 KB | `archive/2026-12-17_2116_SARC0000_v6_Spin-on-This` |
+| **Slot 11** | **Spin on This (57.4%)** | `SARC0010` | `v5` | 2026-12-17 21:12 | 586.1 KB | `archive/2026-12-17_2112_SARC0010_v5_Spin-on-This` |
+| **Slot 10** | **Security Expert (56.4%)** | `SARC0009` | `v5` | 2026-12-17 18:58 | 570.4 KB | `archive/2026-12-17_1858_SARC0009_v5_Security-Expert` |
+| **Slot 12** | **Credit Check (53.5%)** | `SARC0011` | `v5` | 2026-12-17 15:28 | 570.7 KB | `archive/2026-12-17_1528_SARC0011_v5_Credit-Check` |
+| **Slot 13** | **Dubious Provenance (51.5%)** | `SARC0012` | `v5` | 2026-12-17 12:30 | 566.5 KB | `archive/2026-12-17_1230_SARC0012_v5_Dubious-Provenance` |
 | **Slot 14** | **Dubious Provenance (51.5%)** | `SARC0013` | `v7` | 2026-12-16 21:12 | 543.6 KB | `archive/2026-12-16_2112_SARC0013_v7_Dubious-Provenance` |
 | **Slot 15** | **Dubious Provenance (51.5%)** | `SARC0014` | `v5` | 2026-12-16 16:58 | 543.8 KB | `archive/2026-12-16_1658_SARC0014_v5_Dubious-Provenance` |
 | **Slot 9** | **Dubious Provenance (51.5%)** | `SARC0008` | `v5` | 2026-12-16 15:58 | 550.2 KB | `archive/2026-12-16_1558_SARC0008_v5_Dubious-Provenance` |
