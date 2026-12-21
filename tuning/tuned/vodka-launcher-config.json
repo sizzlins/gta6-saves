@@ -22,7 +22,7 @@
     "rt": "hardware",
     "mipBias": null,
     "subrenderWorkers": 8,
-    "lazyPipelines": true,
+    "lazyPipelines": false,
     "prepareMode": "full",
     "perfOverlay": false,
     "hidePipelineBanner": false,
@@ -31,6 +31,7 @@
     "gameLanguage": "en-US",
     "ultrawide": false,
     "disableNativeMods": false,
+    "noLetterbox": false,
     "allowTearing": true,
     "vsync": false,
     "asyncCompute": true,
@@ -46,6 +47,7 @@
     "useMfgUnlocker": false,
     "mfgUnlocker": ""
   },
+  "rainFixDefaultV090": true,
   "activeProfile": "s",
   "profiles": {
     "Profile 1": {
@@ -72,6 +74,7 @@
         "gameLanguage": "auto",
         "ultrawide": false,
         "disableNativeMods": false,
+        "noLetterbox": false,
         "allowTearing": true,
         "vsync": false,
         "asyncCompute": true,
