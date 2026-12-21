@@ -14,7 +14,7 @@
     <hdrPeakBrightness value="1000" />
     <hdrBlackLevels value="50" />
     <hdrFilmicMode value="true" />
-    <gamma value="30" />
+    <gamma value="19" />
     <anisotropicFiltering value="0" />
     <desiredFPS value="30" />
     <fsrQuality value="0" />
@@ -89,7 +89,7 @@
       <height value="1080" />
     </resolutionFullscreen>
     <tripleBuffered value="false" />
-    <frameRateLimit value="120" />
+    <frameRateLimit value="144" />
     <vSync value="2" />
   </video>
   <videoCardDescription>Xbox Series S</videoCardDescription>
