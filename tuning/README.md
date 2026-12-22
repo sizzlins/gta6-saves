@@ -55,7 +55,7 @@ VRAM telemetry (`vram-observed.json`, `streamBudget: null` Auto):
 | LLT Power Mode | `Balance` (default preset: 60/119 W, 56 s, 97 °C) | `Custom` (`GTA 6`: PL1 70 W, PL2 85 W, Tau 28 s, Cross-Load 55 W, 93 °C cap) |
 | LLT GPU TGP | Default (60 W + 20 W boost) | 105 W cTGP + 25 W Dynamic Boost, 87 °C cap |
 | LLT GPU Overclock | Off (+0 / +0 MHz) | On (+75 MHz core / +200 MHz VRAM) |
-| ThrottleStop FIVR | Profile 2 (`Game`): 0 mV | Profile 1 (`Performance`): Core -140.6 mV, P-Cache -100.6 mV, E-Cache 0 mV, V/F Pt1 +150.4 mV |
+| ThrottleStop FIVR | Profile 2 (`Game`): 0 mV | Profile 1 (`Performance`): Core -140.6 mV, P-Cache -100.6 mV, E-Cache -100.6 mV, V/F Pt1 +150.4 mV |
 | VODKA | Series S, DLSS Quality + 2x FG, `streamBudget: null` (Auto) | Same, plus `lazyPipelines: false`, DRED off, `subrenderWorkers: 8`, `texture_detail = 1 level down` |
 
 Do not copy `-140.6 mV` straight onto another i7-13650HX. Every chip bins differently. Start around `-80` or `-100 mV` on Core and P-Cache, run TS Bench (both 20-thread 960M and 2-thread 120M) and check Windows Event Viewer for WHEA errors after each 10 mV step. Keep V/F Point 1 bumped if idle/light-load crashes show up.
@@ -63,7 +63,7 @@ Do not copy `-140.6 mV` straight onto another i7-13650HX. Every chip bins differ
 ## Quick A/B switch (no file copying)
 
 - Stock: LLT -> Power Mode `Balance`, GPU Overclock `OFF`. ThrottleStop -> 2nd dot (`Game`, 0 mV).
-- Tuned: LLT -> Power Mode `Custom` (`GTA 6`), GPU Overclock `ON`. ThrottleStop -> 1st dot (`Performance`, -140.6 / -100.6 mV).
+- Tuned: LLT -> Power Mode `Custom` (`GTA 6`), GPU Overclock `ON`. ThrottleStop -> 1st dot (`Performance`, -140.6 mV Core / -100.6 mV P- & E-Cache).
 
 ## Files in this folder
 
