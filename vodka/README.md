@@ -1,38 +1,53 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Total: **63 manual saves** (15 active + 48 archived) + **1 autosave**.
+Total: **78 manual saves** (15 active + 63 archived) + **1 autosave**.
 
-Last updated: 2026-12-22 06:43 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
+Last updated: 2026-12-25 11:24 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
 
 ## Active Slots (`saves/`)
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
-| **Autosave** | **(Autosave) Photo/Shoot (74.2%)** | `SARC0015` | `v2153` | 2026-12-22 06:42 | 619.8 KB |
-| **Slot 10** | **Photo/Shoot (74.2%)** | `SARC0009` | `v7` | 2026-12-22 06:42 | 620.1 KB |
-| **Slot 12** | **Photo/Shoot (74.2%)** | `SARC0011` | `v7` | 2026-12-22 05:45 | 614.1 KB |
-| **Profile** | **Player** | `Player` | `v146` | 2026-12-22 05:03 | 2.3 KB |
-| **Slot 13** | **Photo/Shoot (74.2%)** | `SARC0012` | `v11` | 2026-12-22 04:27 | 629.3 KB |
-| **Slot 14** | **Photo/Shoot (74.2%)** | `SARC0013` | `v13` | 2026-12-22 03:33 | 618.1 KB |
-| **Slot 9** | **Photo/Shoot (74.2%)** | `SARC0008` | `v7` | 2026-12-21 20:59 | 627.9 KB |
-| **Slot 8** | **Photo/Shoot (74.2%)** | `SARC0007` | `v7` | 2026-12-21 19:48 | 634.7 KB |
-| **Slot 7** | **Party Hard (73.3%)** | `SARC0006` | `v7` | 2026-12-21 14:12 | 635.6 KB |
-| **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v56` | 2026-12-21 14:12 | 7.5 KB |
-| **Slot 6** | **Party Hard (73.3%)** | `SARC0005` | `v7` | 2026-12-21 10:18 | 627.5 KB |
-| **Slot 5** | **Party Hard (73.3%)** | `SARC0004` | `v7` | 2026-12-21 01:31 | 638 KB |
-| **Slot 4** | **Party Hard (73.3%)** | `SARC0003` | `v7` | 2026-12-21 00:30 | 627 KB |
-| **Slot 3** | **Party Hard (73.3%)** | `SARC0002` | `v9` | 2026-12-21 00:01 | 637.4 KB |
-| **Slot 15** | **Party Hard (73.3%)** | `SARC0014` | `v10` | 2026-12-20 22:06 | 623 KB |
-| **Slot 2** | **Party Hard (73.3%)** | `SARC0001` | `v8` | 2026-12-20 11:03 | 621.4 KB |
-| **Slot 1** | **Party Hard (73.3%)** | `SARC0000` | `v7` | 2026-12-20 00:09 | 628.8 KB |
-| **Slot 11** | **Lawyer Up (71.3%)** | `SARC0010` | `v6` | 2026-12-19 21:52 | 608.2 KB |
+| **Slot 5** | **Honest Abe (99%)** | `SARC0004` | `v9` | 2026-12-25 11:24 | 621 KB |
+| **Autosave** | **(Autosave) Honest Abe (99%)** | `SARC0015` | `v2853` | 2026-12-25 11:23 | 620 KB |
+| **Profile** | **Player** | `Player` | `v188` | 2026-12-25 10:50 | 2.3 KB |
+| **Slot 4** | **Honest Abe (99%)** | `SARC0003` | `v9` | 2026-12-25 03:52 | 627.7 KB |
+| **Slot 3** | **Honest Abe (99%)** | `SARC0002` | `v11` | 2026-12-25 03:43 | 627.1 KB |
+| **Slot 15** | **Honest Abe (99%)** | `SARC0014` | `v12` | 2026-12-24 21:21 | 618.3 KB |
+| **Slot 2** | **Honest Abe (99%)** | `SARC0001` | `v10` | 2026-12-24 21:05 | 618.6 KB |
+| **Slot 1** | **VCIA Takedown (92.1%)** | `SARC0000` | `v9` | 2026-12-24 17:35 | 613.3 KB |
+| **Slot 11** | **VCIA Takedown (92.1%)** | `SARC0010` | `v8` | 2026-12-24 16:39 | 612.4 KB |
+| **Slot 10** | **VCIA Takedown (92.1%)** | `SARC0009` | `v8` | 2026-12-24 12:37 | 655.1 KB |
+| **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v64` | 2026-12-24 11:53 | 7.5 KB |
+| **Slot 12** | **Fully Catered (90.1%)** | `SARC0011` | `v8` | 2026-12-24 00:16 | 649.7 KB |
+| **Slot 13** | **Dirty Work (85.1%)** | `SARC0012` | `v12` | 2026-12-23 22:33 | 656.8 KB |
+| **Slot 14** | **Fresh Evidence (81.2%)** | `SARC0013` | `v14` | 2026-12-23 19:43 | 648 KB |
+| **Slot 9** | **Fresh Evidence (81.2%)** | `SARC0008` | `v8` | 2026-12-23 19:40 | 656.2 KB |
+| **Slot 8** | **Fresh Evidence (81.2%)** | `SARC0007` | `v8` | 2026-12-23 16:45 | 631.8 KB |
+| **Slot 7** | **Delivery Day (80.2%)** | `SARC0006` | `v8` | 2026-12-23 16:14 | 637.4 KB |
+| **Slot 6** | **Adventures in Babysitting (78.2%)** | `SARC0005` | `v8` | 2026-12-23 15:32 | 628.6 KB |
 
 ## Archived Saves (`archive/`)
 
 | Original Slot | Mission / Label | Container | Rev | Saved At | Size | Folder |
 |---|---|---|---|---|---|---|
+| **Slot 10** | **Photo/Shoot (74.2%)** | `SARC0009` | `v7` | 2026-12-22 06:42 | 620.1 KB | `archive/2026-12-22_0642_SARC0009_v7_Photo-Shoot` |
+| **Slot 12** | **Photo/Shoot (74.2%)** | `SARC0011` | `v7` | 2026-12-22 05:45 | 614.1 KB | `archive/2026-12-22_0545_SARC0011_v7_Photo-Shoot` |
+| **Slot 13** | **Photo/Shoot (74.2%)** | `SARC0012` | `v11` | 2026-12-22 04:27 | 629.3 KB | `archive/2026-12-22_0427_SARC0012_v11_Photo-Shoot` |
+| **Slot 14** | **Photo/Shoot (74.2%)** | `SARC0013` | `v13` | 2026-12-22 03:33 | 618.1 KB | `archive/2026-12-22_0333_SARC0013_v13_Photo-Shoot` |
+| **Slot 9** | **Photo/Shoot (74.2%)** | `SARC0008` | `v7` | 2026-12-21 20:59 | 627.9 KB | `archive/2026-12-21_2059_SARC0008_v7_Photo-Shoot` |
+| **Slot 8** | **Photo/Shoot (74.2%)** | `SARC0007` | `v7` | 2026-12-21 19:48 | 634.7 KB | `archive/2026-12-21_1948_SARC0007_v7_Photo-Shoot` |
+| **Slot 7** | **Party Hard (73.3%)** | `SARC0006` | `v7` | 2026-12-21 14:12 | 635.6 KB | `archive/2026-12-21_1412_SARC0006_v7_Party-Hard` |
+| **Slot 6** | **Party Hard (73.3%)** | `SARC0005` | `v7` | 2026-12-21 10:18 | 627.5 KB | `archive/2026-12-21_1018_SARC0005_v7_Party-Hard` |
+| **Slot 5** | **Party Hard (73.3%)** | `SARC0004` | `v7` | 2026-12-21 01:31 | 638 KB | `archive/2026-12-21_0131_SARC0004_v7_Party-Hard` |
+| **Slot 4** | **Party Hard (73.3%)** | `SARC0003` | `v7` | 2026-12-21 00:30 | 627 KB | `archive/2026-12-21_0030_SARC0003_v7_Party-Hard` |
+| **Slot 3** | **Party Hard (73.3%)** | `SARC0002` | `v9` | 2026-12-21 00:01 | 637.4 KB | `archive/2026-12-21_0001_SARC0002_v9_Party-Hard` |
 | **Slot 14** | **The Cartel Heist (66.3%)** | `SARC0013` | `v12` | 2026-12-20 22:09 | 591.2 KB | `archive/2026-12-20_2209_SARC0013_v12_The-Cartel-Heist` |
+| **Slot 15** | **Party Hard (73.3%)** | `SARC0014` | `v10` | 2026-12-20 22:06 | 623 KB | `archive/2026-12-20_2206_SARC0014_v10_Party-Hard` |
 | **Slot 13** | **B19A-3: Complete Moses All (73.3%)** | `SARC0012` | `v9` | 2026-12-20 21:58 | 612.6 KB | `archive/2026-12-20_2209_SARC0012_v10_Lawyer-Up` |
+| **Slot 2** | **Party Hard (73.3%)** | `SARC0001` | `v8` | 2026-12-20 11:03 | 621.4 KB | `archive/2026-12-20_1103_SARC0001_v8_Party-Hard` |
+| **Slot 1** | **Party Hard (73.3%)** | `SARC0000` | `v7` | 2026-12-20 00:09 | 628.8 KB | `archive/2026-12-20_0009_SARC0000_v7_Party-Hard` |
+| **Slot 11** | **Lawyer Up (71.3%)** | `SARC0010` | `v6` | 2026-12-19 21:52 | 608.2 KB | `archive/2026-12-19_2152_SARC0010_v6_Lawyer-Up` |
 | **Slot 10** | **Lawyer Up (71.3%)** | `SARC0009` | `v6` | 2026-12-19 20:43 | 607.7 KB | `archive/2026-12-19_2043_SARC0009_v6_Lawyer-Up` |
 | **Slot 12** | **Lawyer Up (71.3%)** | `SARC0011` | `v6` | 2026-12-19 17:57 | 615.7 KB | `archive/2026-12-19_1757_SARC0011_v6_Lawyer-Up` |
 | **Slot 15** | **Bricked Up (65.3%)** | `SARC0014` | `v6` | 2026-12-18 21:19 | 587.6 KB | `archive/2026-12-18_2119_SARC0014_v6_Bricked-Up` |
