@@ -1,10 +1,113 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
+Last updated: 2026-12-25 14:56 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA compatibility).
+
+## VODKA (`vodka/`)
+
+Also mirrored in [`vodka/README.md`](vodka/README.md).
+
+Total: **78 manual saves** (15 active + 63 archived) + **1 autosave**.
+
+### Active Slots (`vodka/saves/`)
+
+| Slot | Mission / Label | Container | Rev | Saved At | Size |
+|---|---|---|---|---|---|
+| **Slot 5** | **Honest Abe (99%)** | `SARC0004` | `v9` | 2026-12-25 11:24 | 621 KB |
+| **Autosave** | **(Autosave) Honest Abe (99%)** | `SARC0015` | `v2853` | 2026-12-25 11:23 | 620 KB |
+| **Profile** | **Player** | `Player` | `v188` | 2026-12-25 10:50 | 2.3 KB |
+| **Slot 4** | **Honest Abe (99%)** | `SARC0003` | `v9` | 2026-12-25 03:52 | 627.7 KB |
+| **Slot 3** | **Honest Abe (99%)** | `SARC0002` | `v11` | 2026-12-25 03:43 | 627.1 KB |
+| **Slot 15** | **Honest Abe (99%)** | `SARC0014` | `v12` | 2026-12-24 21:21 | 618.3 KB |
+| **Slot 2** | **Honest Abe (99%)** | `SARC0001` | `v10` | 2026-12-24 21:05 | 618.6 KB |
+| **Slot 1** | **VCIA Takedown (92.1%)** | `SARC0000` | `v9` | 2026-12-24 17:35 | 613.3 KB |
+| **Slot 11** | **VCIA Takedown (92.1%)** | `SARC0010` | `v8` | 2026-12-24 16:39 | 612.4 KB |
+| **Slot 10** | **VCIA Takedown (92.1%)** | `SARC0009` | `v8` | 2026-12-24 12:37 | 655.1 KB |
+| **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v64` | 2026-12-24 11:53 | 7.5 KB |
+| **Slot 12** | **Fully Catered (90.1%)** | `SARC0011` | `v8` | 2026-12-24 00:16 | 649.7 KB |
+| **Slot 13** | **Dirty Work (85.1%)** | `SARC0012` | `v12` | 2026-12-23 22:33 | 656.8 KB |
+| **Slot 14** | **Fresh Evidence (81.2%)** | `SARC0013` | `v14` | 2026-12-23 19:43 | 648 KB |
+| **Slot 9** | **Fresh Evidence (81.2%)** | `SARC0008` | `v8` | 2026-12-23 19:40 | 656.2 KB |
+| **Slot 8** | **Fresh Evidence (81.2%)** | `SARC0007` | `v8` | 2026-12-23 16:45 | 631.8 KB |
+| **Slot 7** | **Delivery Day (80.2%)** | `SARC0006` | `v8` | 2026-12-23 16:14 | 637.4 KB |
+| **Slot 6** | **Adventures in Babysitting (78.2%)** | `SARC0005` | `v8` | 2026-12-23 15:32 | 628.6 KB |
+
+### Archived Saves (`vodka/archive/`)
+
+| Original Slot | Mission / Label | Container | Rev | Saved At | Size | Folder |
+|---|---|---|---|---|---|---|
+| **Slot 10** | **Photo/Shoot (74.2%)** | `SARC0009` | `v7` | 2026-12-22 06:42 | 620.1 KB | `vodka/archive/2026-12-22_0642_SARC0009_v7_Photo-Shoot` |
+| **Slot 12** | **Photo/Shoot (74.2%)** | `SARC0011` | `v7` | 2026-12-22 05:45 | 614.1 KB | `vodka/archive/2026-12-22_0545_SARC0011_v7_Photo-Shoot` |
+| **Slot 13** | **Photo/Shoot (74.2%)** | `SARC0012` | `v11` | 2026-12-22 04:27 | 629.3 KB | `vodka/archive/2026-12-22_0427_SARC0012_v11_Photo-Shoot` |
+| **Slot 14** | **Photo/Shoot (74.2%)** | `SARC0013` | `v13` | 2026-12-22 03:33 | 618.1 KB | `vodka/archive/2026-12-22_0333_SARC0013_v13_Photo-Shoot` |
+| **Slot 9** | **Photo/Shoot (74.2%)** | `SARC0008` | `v7` | 2026-12-21 20:59 | 627.9 KB | `vodka/archive/2026-12-21_2059_SARC0008_v7_Photo-Shoot` |
+| **Slot 8** | **Photo/Shoot (74.2%)** | `SARC0007` | `v7` | 2026-12-21 19:48 | 634.7 KB | `vodka/archive/2026-12-21_1948_SARC0007_v7_Photo-Shoot` |
+| **Slot 7** | **Party Hard (73.3%)** | `SARC0006` | `v7` | 2026-12-21 14:12 | 635.6 KB | `vodka/archive/2026-12-21_1412_SARC0006_v7_Party-Hard` |
+| **Slot 6** | **Party Hard (73.3%)** | `SARC0005` | `v7` | 2026-12-21 10:18 | 627.5 KB | `vodka/archive/2026-12-21_1018_SARC0005_v7_Party-Hard` |
+| **Slot 5** | **Party Hard (73.3%)** | `SARC0004` | `v7` | 2026-12-21 01:31 | 638 KB | `vodka/archive/2026-12-21_0131_SARC0004_v7_Party-Hard` |
+| **Slot 4** | **Party Hard (73.3%)** | `SARC0003` | `v7` | 2026-12-21 00:30 | 627 KB | `vodka/archive/2026-12-21_0030_SARC0003_v7_Party-Hard` |
+| **Slot 3** | **Party Hard (73.3%)** | `SARC0002` | `v9` | 2026-12-21 00:01 | 637.4 KB | `vodka/archive/2026-12-21_0001_SARC0002_v9_Party-Hard` |
+| **Slot 14** | **The Cartel Heist (66.3%)** | `SARC0013` | `v12` | 2026-12-20 22:09 | 591.2 KB | `vodka/archive/2026-12-20_2209_SARC0013_v12_The-Cartel-Heist` |
+| **Slot 15** | **Party Hard (73.3%)** | `SARC0014` | `v10` | 2026-12-20 22:06 | 623 KB | `vodka/archive/2026-12-20_2206_SARC0014_v10_Party-Hard` |
+| **Slot 13** | **B19A-3: Complete Moses All (73.3%)** | `SARC0012` | `v9` | 2026-12-20 21:58 | 612.6 KB | `vodka/archive/2026-12-20_2209_SARC0012_v10_Lawyer-Up` |
+| **Slot 2** | **Party Hard (73.3%)** | `SARC0001` | `v8` | 2026-12-20 11:03 | 621.4 KB | `vodka/archive/2026-12-20_1103_SARC0001_v8_Party-Hard` |
+| **Slot 1** | **Party Hard (73.3%)** | `SARC0000` | `v7` | 2026-12-20 00:09 | 628.8 KB | `vodka/archive/2026-12-20_0009_SARC0000_v7_Party-Hard` |
+| **Slot 11** | **Lawyer Up (71.3%)** | `SARC0010` | `v6` | 2026-12-19 21:52 | 608.2 KB | `vodka/archive/2026-12-19_2152_SARC0010_v6_Lawyer-Up` |
+| **Slot 10** | **Lawyer Up (71.3%)** | `SARC0009` | `v6` | 2026-12-19 20:43 | 607.7 KB | `vodka/archive/2026-12-19_2043_SARC0009_v6_Lawyer-Up` |
+| **Slot 12** | **Lawyer Up (71.3%)** | `SARC0011` | `v6` | 2026-12-19 17:57 | 615.7 KB | `vodka/archive/2026-12-19_1757_SARC0011_v6_Lawyer-Up` |
+| **Slot 15** | **Bricked Up (65.3%)** | `SARC0014` | `v6` | 2026-12-18 21:19 | 587.6 KB | `vodka/archive/2026-12-18_2119_SARC0014_v6_Bricked-Up` |
+| **Slot 9** | **Hidden Charges (64.3%)** | `SARC0008` | `v6` | 2026-12-18 20:41 | 584.4 KB | `vodka/archive/2026-12-18_2041_SARC0008_v6_Hidden-Charges` |
+| **Slot 8** | **Hidden Charges (64.3%)** | `SARC0007` | `v6` | 2026-12-18 20:35 | 576.9 KB | `vodka/archive/2026-12-18_2035_SARC0007_v6_Hidden-Charges` |
+| **Slot 7** | **Hidden Charges (64.3%)** | `SARC0006` | `v6` | 2026-12-18 20:26 | 592 KB | `vodka/archive/2026-12-18_2026_SARC0006_v6_Hidden-Charges` |
+| **Slot 6** | **Ride or Die (61.4%)** | `SARC0005` | `v6` | 2026-12-18 14:26 | 602.5 KB | `vodka/archive/2026-12-18_1426_SARC0005_v6_Ride-or-Die` |
+| **Slot 5** | **The Missing Link (60.4%)** | `SARC0004` | `v6` | 2026-12-18 14:03 | 589.6 KB | `vodka/archive/2026-12-18_1403_SARC0004_v6_The-Missing-Link` |
+| **Slot 4** | **Safe Word (59.4%)** | `SARC0003` | `v6` | 2026-12-18 13:22 | 565.2 KB | `vodka/archive/2026-12-18_1322_SARC0003_v6_Safe-Word` |
+| **Slot 3** | **Company Property (58.4%)** | `SARC0002` | `v8` | 2026-12-18 02:41 | 590.8 KB | `vodka/archive/2026-12-18_0241_SARC0002_v8_Company-Property` |
+| **Slot 2** | **Company Property (58.4%)** | `SARC0001` | `v7` | 2026-12-18 01:43 | 582.7 KB | `vodka/archive/2026-12-18_0143_SARC0001_v7_Company-Property` |
+| **Slot 1** | **Spin on This (57.4%)** | `SARC0000` | `v6` | 2026-12-17 21:16 | 583.1 KB | `vodka/archive/2026-12-17_2116_SARC0000_v6_Spin-on-This` |
+| **Slot 11** | **Spin on This (57.4%)** | `SARC0010` | `v5` | 2026-12-17 21:12 | 586.1 KB | `vodka/archive/2026-12-17_2112_SARC0010_v5_Spin-on-This` |
+| **Slot 10** | **Security Expert (56.4%)** | `SARC0009` | `v5` | 2026-12-17 18:58 | 570.4 KB | `vodka/archive/2026-12-17_1858_SARC0009_v5_Security-Expert` |
+| **Slot 12** | **Credit Check (53.5%)** | `SARC0011` | `v5` | 2026-12-17 15:28 | 570.7 KB | `vodka/archive/2026-12-17_1528_SARC0011_v5_Credit-Check` |
+| **Slot 13** | **Dubious Provenance (51.5%)** | `SARC0012` | `v5` | 2026-12-17 12:30 | 566.5 KB | `vodka/archive/2026-12-17_1230_SARC0012_v5_Dubious-Provenance` |
+| **Slot 14** | **Dubious Provenance (51.5%)** | `SARC0013` | `v7` | 2026-12-16 21:12 | 543.6 KB | `vodka/archive/2026-12-16_2112_SARC0013_v7_Dubious-Provenance` |
+| **Slot 15** | **Dubious Provenance (51.5%)** | `SARC0014` | `v5` | 2026-12-16 16:58 | 543.8 KB | `vodka/archive/2026-12-16_1658_SARC0014_v5_Dubious-Provenance` |
+| **Slot 9** | **Dubious Provenance (51.5%)** | `SARC0008` | `v5` | 2026-12-16 15:58 | 550.2 KB | `vodka/archive/2026-12-16_1558_SARC0008_v5_Dubious-Provenance` |
+| **Slot 8** | **Dubious Provenance (51.5%)** | `SARC0007` | `v5` | 2026-12-16 13:17 | 537.4 KB | `vodka/archive/2026-12-16_1317_SARC0007_v5_Dubious-Provenance` |
+| **Slot 7** | **Dubious Provenance (51.5%)** | `SARC0006` | `v5` | 2026-12-16 12:41 | 517.1 KB | `vodka/archive/2026-12-16_1241_SARC0006_v5_Dubious-Provenance` |
+| **Slot 6** | **Dubious Provenance (51.5%)** | `SARC0005` | `v5` | 2026-12-15 23:26 | 516.8 KB | `vodka/archive/2026-12-15_2326_SARC0005_v5_Dubious-Provenance` |
+| **Slot 5** | **Dubious Provenance (51.5%)** | `SARC0004` | `v5` | 2026-12-15 22:55 | 527.2 KB | `vodka/archive/2026-12-15_2255_SARC0004_v5_Dubious-Provenance` |
+| **Slot 4** | **Dubious Provenance (50.5%)** | `SARC0003` | `v5` | 2026-12-15 20:04 | 525.4 KB | `vodka/archive/2026-12-15_2004_SARC0003_v5_Dubious-Provenance` |
+| **Slot 3** | **Dubious Provenance (50.5%)** | `SARC0002` | `v7` | 2026-12-15 19:27 | 505.8 KB | `vodka/archive/2026-12-15_1927_SARC0002_v7_Dubious-Provenance` |
+| **Slot 2** | **Dubious Provenance (50.5%)** | `SARC0001` | `v6` | 2026-12-15 17:58 | 508.4 KB | `vodka/archive/2026-12-15_1758_SARC0001_v6_Dubious-Provenance` |
+| **Slot 1** | **Dubious Provenance (50.5%)** | `SARC0000` | `v5` | 2026-12-15 17:56 | 505.9 KB | `vodka/archive/2026-12-15_1756_SARC0000_v5_Dubious-Provenance` |
+| **Slot 11** | **Dubious Provenance (50.5%)** | `SARC0010` | `v4` | 2026-12-15 17:38 | 514.4 KB | `vodka/archive/2026-12-15_1738_SARC0010_v4_Dubious-Provenance` |
+| **Slot 10** | **Dubious Provenance (50.5%)** | `SARC0009` | `v4` | 2026-12-15 16:55 | 502 KB | `vodka/archive/2026-12-15_1655_SARC0009_v4_Dubious-Provenance` |
+| **Slot 12** | **Dubious Provenance (50.5%)** | `SARC0011` | `v4` | 2026-12-15 15:18 | 513.5 KB | `vodka/archive/2026-12-15_1518_SARC0011_v4_Dubious-Provenance` |
+| **Slot 13** | **Dubious Provenance (50.5%)** | `SARC0012` | `v4` | 2026-12-15 06:03 | 490.7 KB | `vodka/archive/2026-12-15_0603_SARC0012_v4_Dubious-Provenance` |
+| **Slot 14** | **Dubious Provenance (50.5%)** | `SARC0013` | `v6` | 2026-12-14 19:31 | 491.1 KB | `vodka/archive/2026-12-14_1931_SARC0013_v6_Dubious-Provenance` |
+| **Slot 15** | **Dubious Provenance (50.5%)** | `SARC0014` | `v4` | 2026-12-14 14:11 | 498.3 KB | `vodka/archive/2026-12-14_1411_SARC0014_v4_Dubious-Provenance` |
+| **Slot 9** | **Dubious Provenance (50.5%)** | `SARC0008` | `v4` | 2026-12-14 13:57 | 486.3 KB | `vodka/archive/2026-12-14_1357_SARC0008_v4_Dubious-Provenance` |
+| **Slot 8** | **First Impressions (49.5%)** | `SARC0007` | `v4` | 2026-12-14 12:37 | 506.5 KB | `vodka/archive/2026-12-14_1237_SARC0007_v4_First-Impressions` |
+| **Slot 7** | **First Impressions (49.5%)** | `SARC0006` | `v4` | 2026-12-14 12:25 | 521.7 KB | `vodka/archive/2026-12-14_1225_SARC0006_v4_First-Impressions` |
+| **Slot 6** | **First Impressions (49.5%)** | `SARC0005` | `v4` | 2026-12-13 23:12 | 504.7 KB | `vodka/archive/2026-12-13_2312_SARC0005_v4_First-Impressions` |
+| **Slot 5** | **First Impressions (49.5%)** | `SARC0004` | `v4` | 2026-12-13 22:06 | 488.7 KB | `vodka/archive/2026-12-13_2206_SARC0004_v4_First-Impressions` |
+| **Slot 4** | **First Impressions (49.5%)** | `SARC0003` | `v4` | 2026-12-13 21:11 | 474.9 KB | `vodka/archive/2026-12-13_2111_SARC0003_v4_First-Impressions` |
+| **Slot 3** | **First Impressions (49.5%)** | `SARC0002` | `v6` | 2026-12-13 18:00 | 499.1 KB | `vodka/archive/2026-12-13_1800_SARC0002_v6_First-Impressions` |
+| **Slot 2** | **Mami Knows Best (46.5%)** | `SARC0001` | `v5` | 2026-12-13 13:56 | 460 KB | `vodka/archive/2026-12-13_1356_SARC0001_v5_Mami-Knows-Best` |
+| **Slot 1** | **Mami Knows Best (46.5%)** | `SARC0000` | `v4` | 2026-12-13 13:41 | 472.3 KB | `vodka/archive/2026-12-13_1341_SARC0000_v4_Mami-Knows-Best` |
+| **Slot 11** | **Here, Kitty Kitty (45.5%)** | `SARC0010` | `v3` | 2026-12-13 12:37 | 464.2 KB | `vodka/archive/2026-12-13_1237_SARC0010_v3_Here-Kitty-Kitty` |
+| **Slot 10** | **Here, Kitty Kitty (45.5%)** | `SARC0009` | `v3` | 2026-12-13 12:26 | 448.5 KB | `vodka/archive/2026-12-13_1226_SARC0009_v3_Here-Kitty-Kitty` |
+| **Slot 12** | **Here, Kitty Kitty (45.5%)** | `SARC0011` | `v3` | 2026-12-13 11:57 | 468.2 KB | `vodka/archive/2026-12-13_1157_SARC0011_v3_Here-Kitty-Kitty` |
+| **Slot 13** | **Here, Kitty Kitty (45.5%)** | `SARC0012` | `v3` | 2026-12-13 01:20 | 465.8 KB | `vodka/archive/2026-12-13_0120_SARC0012_v3_Here-Kitty-Kitty` |
+
+> To restore an archived save, copy the `SARC...` folder inside `vodka/archive/<folder>/` into `Vodka\data\7952987A\saves\0009000000000001\00000000-0000-0000-0000-00007952987a\` (replacing that slot's folder).
+
+> Keep both `vodka/saves/` and `vodka/storage/` together when restoring into `Vodka\data\7952987A\`.
+
+## LarpCity (`saves/`)
+
 Total: **51 manual saves** (15 active + 36 archived) + **1 autosave**.
 
-Last updated: 2026-12-25 11:24 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
-
-## Active Slots (`saves/`)
+### Active Slots (`saves/`)
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
@@ -27,7 +130,7 @@ Last updated: 2026-12-25 11:24 (auto-generated from save headers; folder names k
 | **Slot 8** | **Here, Kitty Kitty (45.5%)** | `SARC0007` | `v3` | 2026-12-12 23:39 | 457.2 KB |
 | **Slot 7** | **Boobie Time (43.6%)** | `SARC0006` | `v3` | 2026-12-12 20:40 | 454.5 KB |
 
-## Archived Saves (`archive/`)
+### Archived Saves (`archive/`)
 
 | Original Slot | Mission / Label | Container | Rev | Saved At | Size | Folder |
 |---|---|---|---|---|---|---|

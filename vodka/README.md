@@ -1,8 +1,8 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Total: **78 manual saves** (15 active + 63 archived) + **1 autosave**.
+Last updated: 2026-12-25 14:56 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA compatibility).
 
-Last updated: 2026-12-25 11:24 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility).
+Total: **78 manual saves** (15 active + 63 archived) + **1 autosave**.
 
 ## Active Slots (`saves/`)
 

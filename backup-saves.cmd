@@ -29,9 +29,6 @@ if errorlevel 8 (echo Failed to sync storage.& if "%NOPAUSE%"=="0" pause & exit 
 if exist "%LIVE%\settings.ini" copy /y "%LIVE%\settings.ini" "%DEST%\settings.ini" >nul
 if exist "%LIVE%\menu_style.ini" copy /y "%LIVE%\menu_style.ini" "%DEST%\menu_style.ini" >nul
 
-powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_SCRIPT::\r?$', 2; & ([scriptblock]::Create($s[1])) -Mode readme -LiveDir '%LIVE%' -DestDir '%DEST%'"
-if errorlevel 1 (echo Failed to update README.md.& if "%NOPAUSE%"=="0" pause & exit /b 1)
-
 if exist "%VLIVE%\saves" (
     echo Checking for overwritten Vodka manual saves to archive ...
     powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_SCRIPT::\r?$', 2; & ([scriptblock]::Create($s[1])) -Mode archive -LiveDir '%VLIVE%' -DestDir '%VDEST%' -Label 'Vodka'"
@@ -47,6 +44,9 @@ if exist "%VLIVE%\saves" (
 ) else (
     echo Vodka save folder not found, skipping: %VLIVE%
 )
+
+powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_SCRIPT::\r?$', 2; & ([scriptblock]::Create($s[1])) -Mode readme -LiveDir '%LIVE%' -DestDir '%DEST%'"
+if errorlevel 1 (echo Failed to update README.md.& if "%NOPAUSE%"=="0" pause & exit /b 1)
 
 if exist "%LIVE%\storage" (
     echo Exporting new LarpCity camera photos ...
@@ -285,75 +285,101 @@ if ($Mode -eq 'archive') {
 }
 
 # Mode -eq 'readme'
-$rows = @()
-if (Test-Path -LiteralPath $destSaveRoot) {
-    foreach ($dir in (Get-ChildItem -LiteralPath $destSaveRoot -Directory)) {
-        $m = Read-SaveMeta $dir
-        if ($m) { $rows += $m }
-    }
-    $rows = $rows | Sort-Object SavedAtRaw -Descending
-}
+function Build-SaveSection([string]$baseDir, [string]$runnerLabel, [string]$prefix, [string]$subHeading) {
+    $sRoot = Join-Path $baseDir $saveRel
+    $aRoot = Join-Path $baseDir 'archive'
 
-$archivedRows = @()
-if (Test-Path -LiteralPath $archiveRoot) {
-    foreach ($entry in (Get-ChildItem -LiteralPath $archiveRoot -Directory)) {
-        $slotDir = Get-ChildItem -LiteralPath $entry.FullName -Directory | Select-Object -First 1
-        if (-not $slotDir) { continue }
-        $m = Read-SaveMeta $slotDir
-        if ($m) {
-            $archivedRows += [PSCustomObject]@{
-                Kind       = $m.Kind
-                Mission    = $m.Mission
-                Slot       = $m.Slot
-                Version    = $m.Version
-                SavedAt    = $m.SavedAt
-                SavedAtRaw = $m.SavedAtRaw
-                SizeKB     = $m.SizeKB
-                Folder     = $entry.Name
+    $rows = @()
+    if (Test-Path -LiteralPath $sRoot) {
+        foreach ($dir in (Get-ChildItem -LiteralPath $sRoot -Directory)) {
+            $m = Read-SaveMeta $dir
+            if ($m) { $rows += $m }
+        }
+        $rows = @($rows | Sort-Object SavedAtRaw -Descending)
+    }
+
+    $archivedRows = @()
+    if (Test-Path -LiteralPath $aRoot) {
+        foreach ($entry in (Get-ChildItem -LiteralPath $aRoot -Directory)) {
+            $slotDir = Get-ChildItem -LiteralPath $entry.FullName -Directory | Select-Object -First 1
+            if (-not $slotDir) { continue }
+            $m = Read-SaveMeta $slotDir
+            if ($m) {
+                $archivedRows += [PSCustomObject]@{
+                    Kind       = $m.Kind
+                    Mission    = $m.Mission
+                    Slot       = $m.Slot
+                    Version    = $m.Version
+                    SavedAt    = $m.SavedAt
+                    SavedAtRaw = $m.SavedAtRaw
+                    SizeKB     = $m.SizeKB
+                    Folder     = $entry.Name
+                }
             }
         }
+        $archivedRows = @($archivedRows | Sort-Object SavedAtRaw -Descending)
     }
-    $archivedRows = $archivedRows | Sort-Object SavedAtRaw -Descending
+
+    $activeManual  = @($rows | Where-Object { $_.Kind -like 'Slot *' }).Count
+    $autosaveCount = @($rows | Where-Object { $_.Kind -eq 'Autosave' }).Count
+    $archivedCount = $archivedRows.Count
+    $totalManual   = $activeManual + $archivedCount
+
+    $out = @()
+    if ($archivedCount -gt 0) {
+        $out += "Total: **$totalManual manual saves** ($activeManual active + $archivedCount archived) + **$autosaveCount autosave**."
+    } else {
+        $out += "Total: **$activeManual manual saves** + **$autosaveCount autosave**."
+    }
+    $out += ''
+    $out += "$subHeading Active Slots (``${prefix}saves/``)"
+    $out += ''
+    $out += '| Slot | Mission / Label | Container | Rev | Saved At | Size |'
+    $out += '|---|---|---|---|---|---|'
+    foreach ($r in $rows) {
+        $out += "| **$($r.Kind)** | **$($r.Mission)** | ``$($r.Slot)`` | ``$($r.Version)`` | $($r.SavedAt) | $($r.SizeKB) |"
+    }
+
+    if ($archivedCount -gt 0) {
+        $out += ''
+        $out += "$subHeading Archived Saves (``${prefix}archive/``)"
+        $out += ''
+        $out += '| Original Slot | Mission / Label | Container | Rev | Saved At | Size | Folder |'
+        $out += '|---|---|---|---|---|---|---|'
+        foreach ($a in $archivedRows) {
+            $out += "| **$($a.Kind)** | **$($a.Mission)** | ``$($a.Slot)`` | ``$($a.Version)`` | $($a.SavedAt) | $($a.SizeKB) | ``${prefix}archive/$($a.Folder)`` |"
+        }
+        $out += ''
+        $out += "> To restore an archived save, copy the ``SARC...`` folder inside ``${prefix}archive/<folder>/`` into ``$runnerLabel\data\7952987A\saves\0009000000000001\00000000-0000-0000-0000-00007952987a\`` (replacing that slot's folder)."
+    }
+
+    $out += ''
+    $out += "> Keep both ``${prefix}saves/`` and ``${prefix}storage/`` together when restoring into ``$runnerLabel\data\7952987A\``."
+    return $out
 }
 
-$activeManual  = @($rows | Where-Object { $_.Kind -like 'Slot *' }).Count
-$autosaveCount = @($rows | Where-Object { $_.Kind -eq 'Autosave' }).Count
-$archivedCount = $archivedRows.Count
-$totalManual   = $activeManual + $archivedCount
+$vodkaSub = Join-Path $DestDir 'vodka'
+$hasVodka = ($Label -eq 'Larp') -and (Test-Path -LiteralPath (Join-Path $vodkaSub $saveRel))
 
 $md = @()
 $md += '# GTA 6 Save Backups (`7952987A`)'
 $md += ''
-if ($archivedCount -gt 0) {
-    $md += "Total: **$totalManual manual saves** ($activeManual active + $archivedCount archived) + **$autosaveCount autosave**."
+$md += "Last updated: $(Get-Date -Format 'yyyy-MM-dd HH:mm') (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA compatibility)."
+
+if ($hasVodka) {
+    $md += ''
+    $md += '## VODKA (`vodka/`)'
+    $md += ''
+    $md += 'Also mirrored in [`vodka/README.md`](vodka/README.md).'
+    $md += ''
+    $md += Build-SaveSection -baseDir $vodkaSub -runnerLabel 'Vodka' -prefix 'vodka/' -subHeading '###'
+    $md += ''
+    $md += '## LarpCity (`saves/`)'
+    $md += ''
+    $md += Build-SaveSection -baseDir $DestDir -runnerLabel $Label -prefix '' -subHeading '###'
 } else {
-    $md += "Total: **$activeManual manual saves** + **$autosaveCount autosave**."
-}
-$md += ''
-$md += "Last updated: $(Get-Date -Format 'yyyy-MM-dd HH:mm') (auto-generated from save headers; folder names kept intact for Xbox/LarpCity compatibility)."
-$md += ''
-$md += '## Active Slots (`saves/`)'
-$md += ''
-$md += '| Slot | Mission / Label | Container | Rev | Saved At | Size |'
-$md += '|---|---|---|---|---|---|'
-foreach ($r in $rows) {
-    $md += "| **$($r.Kind)** | **$($r.Mission)** | ``$($r.Slot)`` | ``$($r.Version)`` | $($r.SavedAt) | $($r.SizeKB) |"
-}
-
-if ($archivedCount -gt 0) {
     $md += ''
-    $md += '## Archived Saves (`archive/`)'
-    $md += ''
-    $md += '| Original Slot | Mission / Label | Container | Rev | Saved At | Size | Folder |'
-    $md += '|---|---|---|---|---|---|---|'
-    foreach ($a in $archivedRows) {
-        $md += "| **$($a.Kind)** | **$($a.Mission)** | ``$($a.Slot)`` | ``$($a.Version)`` | $($a.SavedAt) | $($a.SizeKB) | ``archive/$($a.Folder)`` |"
-    }
-    $md += ''
-    $md += "> To restore an archived save, copy the ``SARC...`` folder inside ``archive/<folder>/`` into ``$Label\data\7952987A\saves\0009000000000001\00000000-0000-0000-0000-00007952987a\`` (replacing that slot's folder)."
+    $md += Build-SaveSection -baseDir $DestDir -runnerLabel $Label -prefix '' -subHeading '##'
 }
-
-$md += ''
-$md += "> Keep both ``saves/`` and ``storage/`` together when restoring into ``$Label\data\7952987A\``."
 
 Set-Content -Path (Join-Path $DestDir 'README.md') -Value ($md -join "`n") -Encoding UTF8
