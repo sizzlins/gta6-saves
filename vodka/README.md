@@ -1,16 +1,21 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Last updated: 2026-12-25 14:56 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA compatibility).
+Last updated: 2026-12-26 22:02 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner compatibility).
 
-Total: **78 manual saves** (15 active + 63 archived) + **1 autosave**.
+Total: **82 manual saves** (15 active + 67 archived) + **1 autosave**.
 
 ## Active Slots (`saves/`)
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
+| **Slot 9** | **Honest Abe (99%)** | `SARC0008` | `v9` | 2026-12-26 17:05 | 645.1 KB |
+| **Autosave** | **(Autosave) Honest Abe (99%)** | `SARC0015` | `v2991` | 2026-12-26 17:04 | 645.2 KB |
+| **Profile** | **Player** | `Player` | `v193` | 2026-12-26 15:44 | 2.3 KB |
+| **Slot 8** | **Honest Abe (99%)** | `SARC0007` | `v10` | 2026-12-26 07:19 | 644.7 KB |
+| **Slot 7** | **Honest Abe (99%)** | `SARC0006` | `v9` | 2026-12-25 20:16 | 639.9 KB |
+| **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v65` | 2026-12-25 19:40 | 7.5 KB |
+| **Slot 6** | **Honest Abe (99%)** | `SARC0005` | `v9` | 2026-12-25 18:16 | 624.4 KB |
 | **Slot 5** | **Honest Abe (99%)** | `SARC0004` | `v9` | 2026-12-25 11:24 | 621 KB |
-| **Autosave** | **(Autosave) Honest Abe (99%)** | `SARC0015` | `v2853` | 2026-12-25 11:23 | 620 KB |
-| **Profile** | **Player** | `Player` | `v188` | 2026-12-25 10:50 | 2.3 KB |
 | **Slot 4** | **Honest Abe (99%)** | `SARC0003` | `v9` | 2026-12-25 03:52 | 627.7 KB |
 | **Slot 3** | **Honest Abe (99%)** | `SARC0002` | `v11` | 2026-12-25 03:43 | 627.1 KB |
 | **Slot 15** | **Honest Abe (99%)** | `SARC0014` | `v12` | 2026-12-24 21:21 | 618.3 KB |
@@ -18,19 +23,18 @@ Total: **78 manual saves** (15 active + 63 archived) + **1 autosave**.
 | **Slot 1** | **VCIA Takedown (92.1%)** | `SARC0000` | `v9` | 2026-12-24 17:35 | 613.3 KB |
 | **Slot 11** | **VCIA Takedown (92.1%)** | `SARC0010` | `v8` | 2026-12-24 16:39 | 612.4 KB |
 | **Slot 10** | **VCIA Takedown (92.1%)** | `SARC0009` | `v8` | 2026-12-24 12:37 | 655.1 KB |
-| **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v64` | 2026-12-24 11:53 | 7.5 KB |
 | **Slot 12** | **Fully Catered (90.1%)** | `SARC0011` | `v8` | 2026-12-24 00:16 | 649.7 KB |
 | **Slot 13** | **Dirty Work (85.1%)** | `SARC0012` | `v12` | 2026-12-23 22:33 | 656.8 KB |
 | **Slot 14** | **Fresh Evidence (81.2%)** | `SARC0013` | `v14` | 2026-12-23 19:43 | 648 KB |
-| **Slot 9** | **Fresh Evidence (81.2%)** | `SARC0008` | `v8` | 2026-12-23 19:40 | 656.2 KB |
-| **Slot 8** | **Fresh Evidence (81.2%)** | `SARC0007` | `v8` | 2026-12-23 16:45 | 631.8 KB |
-| **Slot 7** | **Delivery Day (80.2%)** | `SARC0006` | `v8` | 2026-12-23 16:14 | 637.4 KB |
-| **Slot 6** | **Adventures in Babysitting (78.2%)** | `SARC0005` | `v8` | 2026-12-23 15:32 | 628.6 KB |
 
 ## Archived Saves (`archive/`)
 
 | Original Slot | Mission / Label | Container | Rev | Saved At | Size | Folder |
 |---|---|---|---|---|---|---|
+| **Slot 9** | **Fresh Evidence (81.2%)** | `SARC0008` | `v8` | 2026-12-23 19:40 | 656.2 KB | `archive/2026-12-23_1940_SARC0008_v8_Fresh-Evidence` |
+| **Slot 8** | **Fresh Evidence (81.2%)** | `SARC0007` | `v8` | 2026-12-23 16:45 | 631.8 KB | `archive/2026-12-23_1645_SARC0007_v8_Fresh-Evidence` |
+| **Slot 7** | **Delivery Day (80.2%)** | `SARC0006` | `v8` | 2026-12-23 16:14 | 637.4 KB | `archive/2026-12-23_1614_SARC0006_v8_Delivery-Day` |
+| **Slot 6** | **Adventures in Babysitting (78.2%)** | `SARC0005` | `v8` | 2026-12-23 15:32 | 628.6 KB | `archive/2026-12-23_1532_SARC0005_v8_Adventures-in-Babysitting` |
 | **Slot 10** | **Photo/Shoot (74.2%)** | `SARC0009` | `v7` | 2026-12-22 06:42 | 620.1 KB | `archive/2026-12-22_0642_SARC0009_v7_Photo-Shoot` |
 | **Slot 12** | **Photo/Shoot (74.2%)** | `SARC0011` | `v7` | 2026-12-22 05:45 | 614.1 KB | `archive/2026-12-22_0545_SARC0011_v7_Photo-Shoot` |
 | **Slot 13** | **Photo/Shoot (74.2%)** | `SARC0012` | `v11` | 2026-12-22 04:27 | 629.3 KB | `archive/2026-12-22_0427_SARC0012_v11_Photo-Shoot` |

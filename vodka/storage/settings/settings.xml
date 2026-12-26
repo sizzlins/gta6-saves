@@ -89,7 +89,7 @@
       <height value="1080" />
     </resolutionFullscreen>
     <tripleBuffered value="false" />
-    <frameRateLimit value="144" />
+    <frameRateLimit value="120" />
     <vSync value="2" />
   </video>
   <videoCardDescription>Xbox Series S</videoCardDescription>

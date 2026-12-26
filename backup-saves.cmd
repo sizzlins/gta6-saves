@@ -6,8 +6,17 @@ set "DEST=%~dp0"
 if "%DEST:~-1%"=="\" set "DEST=%DEST:~0,-1%"
 set "VLIVE=C:\Games\Vodka\data\7952987A"
 set "VDEST=%DEST%\vodka"
+if defined DARNER_DATA_DIR (
+    set "DLIVE=%DARNER_DATA_DIR%\7952987A"
+) else if defined DARNER_HOME (
+    set "DLIVE=%DARNER_HOME%\data\7952987A"
+) else (
+    set "DLIVE=%LOCALAPPDATA%\darner\data\7952987A"
+)
+set "DDEST=%DEST%\darner"
 set "LPHOTOS=%USERPROFILE%\Pictures\GTA6-Photos-LarpCity"
 set "VPHOTOS=%USERPROFILE%\Pictures\GTA6-Photos-VODKA"
+set "DPHOTOS=%USERPROFILE%\Pictures\GTA6-Photos-Darner"
 set "NOPAUSE=0"
 if /i "%~1"=="--nopause" set "NOPAUSE=1"
 
@@ -45,6 +54,22 @@ if exist "%VLIVE%\saves" (
     echo Vodka save folder not found, skipping: %VLIVE%
 )
 
+if exist "%DLIVE%\saves" (
+    echo Checking for overwritten Darner manual saves to archive ...
+    powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_SCRIPT::\r?$', 2; & ([scriptblock]::Create($s[1])) -Mode archive -LiveDir '%DLIVE%' -DestDir '%DDEST%' -Label 'Darner'"
+    if errorlevel 1 (echo Failed to archive overwritten Darner saves.& if "%NOPAUSE%"=="0" pause & exit /b 1)
+    echo Syncing Darner saves from %DLIVE% ...
+    robocopy "%DLIVE%\saves" "%DDEST%\saves" /MIR /NFL /NDL /NJH /NJS /NP >nul
+    if errorlevel 8 (echo Failed to sync Darner saves.& if "%NOPAUSE%"=="0" pause & exit /b 1)
+    if exist "%DLIVE%\storage" robocopy "%DLIVE%\storage" "%DDEST%\storage" /MIR /NFL /NDL /NJH /NJS /NP >nul
+    if exist "%DLIVE%\settings.ini" copy /y "%DLIVE%\settings.ini" "%DDEST%\settings.ini" >nul
+    if exist "%DLIVE%\menu_style.ini" copy /y "%DLIVE%\menu_style.ini" "%DDEST%\menu_style.ini" >nul
+    powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_SCRIPT::\r?$', 2; & ([scriptblock]::Create($s[1])) -Mode readme -LiveDir '%DLIVE%' -DestDir '%DDEST%' -Label 'Darner'"
+    if errorlevel 1 (echo Failed to update Darner README.md.& if "%NOPAUSE%"=="0" pause & exit /b 1)
+) else (
+    echo Darner save folder not found, skipping: %DLIVE%
+)
+
 powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_SCRIPT::\r?$', 2; & ([scriptblock]::Create($s[1])) -Mode readme -LiveDir '%LIVE%' -DestDir '%DEST%'"
 if errorlevel 1 (echo Failed to update README.md.& if "%NOPAUSE%"=="0" pause & exit /b 1)
 
@@ -57,6 +82,11 @@ if exist "%VLIVE%\storage" (
     echo Exporting new Vodka camera photos ...
     powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_SCRIPT::\r?$', 2; & ([scriptblock]::Create($s[1])) -Mode photos -LiveDir '%VLIVE%' -DestDir '%VPHOTOS%'"
     if errorlevel 1 echo Warning: Vodka camera photo export failed; existing photos will still be backed up.
+)
+if exist "%DLIVE%\storage" (
+    echo Exporting new Darner camera photos ...
+    powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_SCRIPT::\r?$', 2; & ([scriptblock]::Create($s[1])) -Mode photos -LiveDir '%DLIVE%' -DestDir '%DPHOTOS%'"
+    if errorlevel 1 echo Warning: Darner camera photo export failed; existing photos will still be backed up.
 )
 
 if exist "%LPHOTOS%" (
@@ -77,8 +107,18 @@ if exist "%VPHOTOS%" (
     echo Vodka camera photos folder not found, skipping
 )
 
+if exist "%DPHOTOS%" (
+    echo Syncing Darner camera photos ...
+    if not exist "%DEST%\photos\Darner" mkdir "%DEST%\photos\Darner"
+    robocopy "%DPHOTOS%" "%DEST%\photos\Darner" /E /NFL /NDL /NJH /NJS /NP >nul
+    if errorlevel 8 (echo Failed to sync Darner camera photos.& if "%NOPAUSE%"=="0" pause & exit /b 1)
+) else (
+    echo Darner camera photos folder not found, skipping
+)
+
 cd /d "%DEST%"
 git add -A README.md saves/ storage/ settings.ini menu_style.ini vodka/ backup-saves.cmd
+if exist darner git add -A darner/
 if exist archive git add -A archive/
 if exist photos git add -A photos/
 if exist update-save-readme.ps1 git rm -f update-save-readme.ps1 >nul 2>&1
@@ -340,6 +380,7 @@ function Build-SaveSection([string]$baseDir, [string]$runnerLabel, [string]$pref
         $out += "| **$($r.Kind)** | **$($r.Mission)** | ``$($r.Slot)`` | ``$($r.Version)`` | $($r.SavedAt) | $($r.SizeKB) |"
     }
 
+    $restoreBase = if ($runnerLabel -eq 'Darner') { '%LOCALAPPDATA%\darner' } else { $runnerLabel }
     if ($archivedCount -gt 0) {
         $out += ''
         $out += "$subHeading Archived Saves (``${prefix}archive/``)"
@@ -350,29 +391,41 @@ function Build-SaveSection([string]$baseDir, [string]$runnerLabel, [string]$pref
             $out += "| **$($a.Kind)** | **$($a.Mission)** | ``$($a.Slot)`` | ``$($a.Version)`` | $($a.SavedAt) | $($a.SizeKB) | ``${prefix}archive/$($a.Folder)`` |"
         }
         $out += ''
-        $out += "> To restore an archived save, copy the ``SARC...`` folder inside ``${prefix}archive/<folder>/`` into ``$runnerLabel\data\7952987A\saves\0009000000000001\00000000-0000-0000-0000-00007952987a\`` (replacing that slot's folder)."
+        $out += "> To restore an archived save, copy the ``SARC...`` folder inside ``${prefix}archive/<folder>/`` into ``$restoreBase\data\7952987A\saves\0009000000000001\00000000-0000-0000-0000-00007952987a\`` (replacing that slot's folder)."
     }
 
     $out += ''
-    $out += "> Keep both ``${prefix}saves/`` and ``${prefix}storage/`` together when restoring into ``$runnerLabel\data\7952987A\``."
+    $out += "> Keep both ``${prefix}saves/`` and ``${prefix}storage/`` together when restoring into ``$restoreBase\data\7952987A\``."
     return $out
 }
 
+$darnerSub = Join-Path $DestDir 'darner'
+$hasDarner = ($Label -eq 'Larp') -and (Test-Path -LiteralPath (Join-Path $darnerSub $saveRel))
 $vodkaSub = Join-Path $DestDir 'vodka'
 $hasVodka = ($Label -eq 'Larp') -and (Test-Path -LiteralPath (Join-Path $vodkaSub $saveRel))
 
 $md = @()
 $md += '# GTA 6 Save Backups (`7952987A`)'
 $md += ''
-$md += "Last updated: $(Get-Date -Format 'yyyy-MM-dd HH:mm') (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA compatibility)."
+$md += "Last updated: $(Get-Date -Format 'yyyy-MM-dd HH:mm') (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner compatibility)."
 
-if ($hasVodka) {
-    $md += ''
-    $md += '## VODKA (`vodka/`)'
-    $md += ''
-    $md += 'Also mirrored in [`vodka/README.md`](vodka/README.md).'
-    $md += ''
-    $md += Build-SaveSection -baseDir $vodkaSub -runnerLabel 'Vodka' -prefix 'vodka/' -subHeading '###'
+if ($hasDarner -or $hasVodka) {
+    if ($hasDarner) {
+        $md += ''
+        $md += '## Darner (`darner/`)'
+        $md += ''
+        $md += 'Also mirrored in [`darner/README.md`](darner/README.md).'
+        $md += ''
+        $md += Build-SaveSection -baseDir $darnerSub -runnerLabel 'Darner' -prefix 'darner/' -subHeading '###'
+    }
+    if ($hasVodka) {
+        $md += ''
+        $md += '## VODKA (`vodka/`)'
+        $md += ''
+        $md += 'Also mirrored in [`vodka/README.md`](vodka/README.md).'
+        $md += ''
+        $md += Build-SaveSection -baseDir $vodkaSub -runnerLabel 'Vodka' -prefix 'vodka/' -subHeading '###'
+    }
     $md += ''
     $md += '## LarpCity (`saves/`)'
     $md += ''
