@@ -14,9 +14,12 @@ if defined DARNER_DATA_DIR (
     set "DLIVE=%LOCALAPPDATA%\darner\data\7952987A"
 )
 set "DDEST=%DEST%\darner"
+set "TLIVE=%LOCALAPPDATA%\larp\data\7952987A"
+set "TDEST=%DEST%\tequila"
 set "LPHOTOS=%USERPROFILE%\Pictures\GTA6-Photos-LarpCity"
 set "VPHOTOS=%USERPROFILE%\Pictures\GTA6-Photos-VODKA"
 set "DPHOTOS=%USERPROFILE%\Pictures\GTA6-Photos-Darner"
+set "TPHOTOS=%USERPROFILE%\Pictures\GTA6-Photos-Tequila"
 set "NOPAUSE=0"
 if /i "%~1"=="--nopause" set "NOPAUSE=1"
 
@@ -70,6 +73,22 @@ if exist "%DLIVE%\saves" (
     echo Darner save folder not found, skipping: %DLIVE%
 )
 
+if exist "%TLIVE%\saves" (
+    echo Checking for overwritten Tequila manual saves to archive ...
+    powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_SCRIPT::\r?$', 2; & ([scriptblock]::Create($s[1])) -Mode archive -LiveDir '%TLIVE%' -DestDir '%TDEST%' -Label 'Tequila'"
+    if errorlevel 1 (echo Failed to archive overwritten Tequila saves.& if "%NOPAUSE%"=="0" pause & exit /b 1)
+    echo Syncing Tequila saves from %TLIVE% ...
+    robocopy "%TLIVE%\saves" "%TDEST%\saves" /MIR /NFL /NDL /NJH /NJS /NP >nul
+    if errorlevel 8 (echo Failed to sync Tequila saves.& if "%NOPAUSE%"=="0" pause & exit /b 1)
+    if exist "%TLIVE%\storage" robocopy "%TLIVE%\storage" "%TDEST%\storage" /MIR /NFL /NDL /NJH /NJS /NP >nul
+    if exist "%TLIVE%\settings.ini" copy /y "%TLIVE%\settings.ini" "%TDEST%\settings.ini" >nul
+    if exist "%TLIVE%\menu_style.ini" copy /y "%TLIVE%\menu_style.ini" "%TDEST%\menu_style.ini" >nul
+    powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_SCRIPT::\r?$', 2; & ([scriptblock]::Create($s[1])) -Mode readme -LiveDir '%TLIVE%' -DestDir '%TDEST%' -Label 'Tequila'"
+    if errorlevel 1 (echo Failed to update Tequila README.md.& if "%NOPAUSE%"=="0" pause & exit /b 1)
+) else (
+    echo Tequila save folder not found, skipping: %TLIVE%
+)
+
 powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_SCRIPT::\r?$', 2; & ([scriptblock]::Create($s[1])) -Mode readme -LiveDir '%LIVE%' -DestDir '%DEST%'"
 if errorlevel 1 (echo Failed to update README.md.& if "%NOPAUSE%"=="0" pause & exit /b 1)
 
@@ -87,6 +106,11 @@ if exist "%DLIVE%\storage" (
     echo Exporting new Darner camera photos ...
     powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_SCRIPT::\r?$', 2; & ([scriptblock]::Create($s[1])) -Mode photos -LiveDir '%DLIVE%' -DestDir '%DPHOTOS%'"
     if errorlevel 1 echo Warning: Darner camera photo export failed; existing photos will still be backed up.
+)
+if exist "%TLIVE%\storage" (
+    echo Exporting new Tequila camera photos ...
+    powershell -NoProfile -ExecutionPolicy Bypass -Command "$s = (Get-Content -Raw -LiteralPath '%~f0') -split '(?m)^::PS_SCRIPT::\r?$', 2; & ([scriptblock]::Create($s[1])) -Mode photos -LiveDir '%TLIVE%' -DestDir '%TPHOTOS%'"
+    if errorlevel 1 echo Warning: Tequila camera photo export failed; existing photos will still be backed up.
 )
 
 if exist "%LPHOTOS%" (
@@ -116,9 +140,19 @@ if exist "%DPHOTOS%" (
     echo Darner camera photos folder not found, skipping
 )
 
+if exist "%TPHOTOS%" (
+    echo Syncing Tequila camera photos ...
+    if not exist "%DEST%\photos\Tequila" mkdir "%DEST%\photos\Tequila"
+    robocopy "%TPHOTOS%" "%DEST%\photos\Tequila" /E /NFL /NDL /NJH /NJS /NP >nul
+    if errorlevel 8 (echo Failed to sync Tequila camera photos.& if "%NOPAUSE%"=="0" pause & exit /b 1)
+) else (
+    echo Tequila camera photos folder not found, skipping
+)
+
 cd /d "%DEST%"
 git add -A README.md saves/ storage/ settings.ini menu_style.ini vodka/ backup-saves.cmd
 if exist darner git add -A darner/
+if exist tequila git add -A tequila/
 if exist archive git add -A archive/
 if exist photos git add -A photos/
 if exist update-save-readme.ps1 git rm -f update-save-readme.ps1 >nul 2>&1
@@ -380,7 +414,7 @@ function Build-SaveSection([string]$baseDir, [string]$runnerLabel, [string]$pref
         $out += "| **$($r.Kind)** | **$($r.Mission)** | ``$($r.Slot)`` | ``$($r.Version)`` | $($r.SavedAt) | $($r.SizeKB) |"
     }
 
-    $restoreBase = if ($runnerLabel -eq 'Darner') { '%LOCALAPPDATA%\darner' } else { $runnerLabel }
+    $restoreBase = if ($runnerLabel -eq 'Darner') { '%LOCALAPPDATA%\darner' } elseif ($runnerLabel -eq 'Tequila') { '%LOCALAPPDATA%\larp' } else { $runnerLabel }
     if ($archivedCount -gt 0) {
         $out += ''
         $out += "$subHeading Archived Saves (``${prefix}archive/``)"
@@ -399,6 +433,8 @@ function Build-SaveSection([string]$baseDir, [string]$runnerLabel, [string]$pref
     return $out
 }
 
+$tequilaSub = Join-Path $DestDir 'tequila'
+$hasTequila = ($Label -eq 'Larp') -and (Test-Path -LiteralPath (Join-Path $tequilaSub $saveRel))
 $darnerSub = Join-Path $DestDir 'darner'
 $hasDarner = ($Label -eq 'Larp') -and (Test-Path -LiteralPath (Join-Path $darnerSub $saveRel))
 $vodkaSub = Join-Path $DestDir 'vodka'
@@ -407,9 +443,17 @@ $hasVodka = ($Label -eq 'Larp') -and (Test-Path -LiteralPath (Join-Path $vodkaSu
 $md = @()
 $md += '# GTA 6 Save Backups (`7952987A`)'
 $md += ''
-$md += "Last updated: $(Get-Date -Format 'yyyy-MM-dd HH:mm') (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner compatibility)."
+$md += "Last updated: $(Get-Date -Format 'yyyy-MM-dd HH:mm') (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility)."
 
-if ($hasDarner -or $hasVodka) {
+if ($hasTequila -or $hasDarner -or $hasVodka) {
+    if ($hasTequila) {
+        $md += ''
+        $md += '## Tequila (`tequila/`)'
+        $md += ''
+        $md += 'Also mirrored in [`tequila/README.md`](tequila/README.md).'
+        $md += ''
+        $md += Build-SaveSection -baseDir $tequilaSub -runnerLabel 'Tequila' -prefix 'tequila/' -subHeading '###'
+    }
     if ($hasDarner) {
         $md += ''
         $md += '## Darner (`darner/`)'

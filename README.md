@@ -1,6 +1,37 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Last updated: 2026-12-26 22:02 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner compatibility).
+Last updated: 2026-12-27 15:57 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
+
+## Tequila (`tequila/`)
+
+Also mirrored in [`tequila/README.md`](tequila/README.md).
+
+Total: **15 manual saves** + **1 autosave**.
+
+### Active Slots (`tequila/saves/`)
+
+| Slot | Mission / Label | Container | Rev | Saved At | Size |
+|---|---|---|---|---|---|
+| **Slot 14** | **Honest Abe (99%)** | `SARC0013` | `v15` | 2026-12-27 11:33 | 633.6 KB |
+| **Autosave** | **(Autosave) Honest Abe (99%)** | `SARC0015` | `v3024` | 2026-12-27 11:32 | 633.4 KB |
+| **Profile** | **Player** | `Player` | `v194` | 2026-12-27 10:34 | 2.3 KB |
+| **Slot 9** | **Honest Abe (99%)** | `SARC0008` | `v9` | 2026-12-26 17:05 | 645.1 KB |
+| **Slot 8** | **Honest Abe (99%)** | `SARC0007` | `v10` | 2026-12-26 07:19 | 644.7 KB |
+| **Slot 7** | **Honest Abe (99%)** | `SARC0006` | `v9` | 2026-12-25 20:16 | 639.9 KB |
+| **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v65` | 2026-12-25 19:40 | 7.5 KB |
+| **Slot 6** | **Honest Abe (99%)** | `SARC0005` | `v9` | 2026-12-25 18:16 | 624.4 KB |
+| **Slot 5** | **Honest Abe (99%)** | `SARC0004` | `v9` | 2026-12-25 11:24 | 621 KB |
+| **Slot 4** | **Honest Abe (99%)** | `SARC0003` | `v9` | 2026-12-25 03:52 | 627.7 KB |
+| **Slot 3** | **Honest Abe (99%)** | `SARC0002` | `v11` | 2026-12-25 03:43 | 627.1 KB |
+| **Slot 15** | **Honest Abe (99%)** | `SARC0014` | `v12` | 2026-12-24 21:21 | 618.3 KB |
+| **Slot 2** | **Honest Abe (99%)** | `SARC0001` | `v10` | 2026-12-24 21:05 | 618.6 KB |
+| **Slot 1** | **VCIA Takedown (92.1%)** | `SARC0000` | `v9` | 2026-12-24 17:35 | 613.3 KB |
+| **Slot 11** | **VCIA Takedown (92.1%)** | `SARC0010` | `v8` | 2026-12-24 16:39 | 612.4 KB |
+| **Slot 10** | **VCIA Takedown (92.1%)** | `SARC0009` | `v8` | 2026-12-24 12:37 | 655.1 KB |
+| **Slot 12** | **Fully Catered (90.1%)** | `SARC0011` | `v8` | 2026-12-24 00:16 | 649.7 KB |
+| **Slot 13** | **Dirty Work (85.1%)** | `SARC0012` | `v12` | 2026-12-23 22:33 | 656.8 KB |
+
+> Keep both `tequila/saves/` and `tequila/storage/` together when restoring into `%LOCALAPPDATA%\larp\data\7952987A\`.
 
 ## Darner (`darner/`)
 
@@ -37,15 +68,16 @@ Total: **15 manual saves** + **1 autosave**.
 
 Also mirrored in [`vodka/README.md`](vodka/README.md).
 
-Total: **82 manual saves** (15 active + 67 archived) + **1 autosave**.
+Total: **83 manual saves** (15 active + 68 archived) + **1 autosave**.
 
 ### Active Slots (`vodka/saves/`)
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
+| **Slot 14** | **Honest Abe (99%)** | `SARC0013` | `v15` | 2026-12-27 11:33 | 633.6 KB |
+| **Autosave** | **(Autosave) Honest Abe (99%)** | `SARC0015` | `v3024` | 2026-12-27 11:32 | 633.4 KB |
+| **Profile** | **Player** | `Player` | `v194` | 2026-12-27 10:34 | 2.3 KB |
 | **Slot 9** | **Honest Abe (99%)** | `SARC0008` | `v9` | 2026-12-26 17:05 | 645.1 KB |
-| **Autosave** | **(Autosave) Honest Abe (99%)** | `SARC0015` | `v2991` | 2026-12-26 17:04 | 645.2 KB |
-| **Profile** | **Player** | `Player` | `v193` | 2026-12-26 15:44 | 2.3 KB |
 | **Slot 8** | **Honest Abe (99%)** | `SARC0007` | `v10` | 2026-12-26 07:19 | 644.7 KB |
 | **Slot 7** | **Honest Abe (99%)** | `SARC0006` | `v9` | 2026-12-25 20:16 | 639.9 KB |
 | **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v65` | 2026-12-25 19:40 | 7.5 KB |
@@ -60,12 +92,12 @@ Total: **82 manual saves** (15 active + 67 archived) + **1 autosave**.
 | **Slot 10** | **VCIA Takedown (92.1%)** | `SARC0009` | `v8` | 2026-12-24 12:37 | 655.1 KB |
 | **Slot 12** | **Fully Catered (90.1%)** | `SARC0011` | `v8` | 2026-12-24 00:16 | 649.7 KB |
 | **Slot 13** | **Dirty Work (85.1%)** | `SARC0012` | `v12` | 2026-12-23 22:33 | 656.8 KB |
-| **Slot 14** | **Fresh Evidence (81.2%)** | `SARC0013` | `v14` | 2026-12-23 19:43 | 648 KB |
 
 ### Archived Saves (`vodka/archive/`)
 
 | Original Slot | Mission / Label | Container | Rev | Saved At | Size | Folder |
 |---|---|---|---|---|---|---|
+| **Slot 14** | **Fresh Evidence (81.2%)** | `SARC0013` | `v14` | 2026-12-23 19:43 | 648 KB | `vodka/archive/2026-12-23_1943_SARC0013_v14_Fresh-Evidence` |
 | **Slot 9** | **Fresh Evidence (81.2%)** | `SARC0008` | `v8` | 2026-12-23 19:40 | 656.2 KB | `vodka/archive/2026-12-23_1940_SARC0008_v8_Fresh-Evidence` |
 | **Slot 8** | **Fresh Evidence (81.2%)** | `SARC0007` | `v8` | 2026-12-23 16:45 | 631.8 KB | `vodka/archive/2026-12-23_1645_SARC0007_v8_Fresh-Evidence` |
 | **Slot 7** | **Delivery Day (80.2%)** | `SARC0006` | `v8` | 2026-12-23 16:14 | 637.4 KB | `vodka/archive/2026-12-23_1614_SARC0006_v8_Delivery-Day` |
