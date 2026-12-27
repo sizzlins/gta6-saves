@@ -1,16 +1,18 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Last updated: 2026-12-27 15:57 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
+Last updated: 2026-12-27 23:30 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
 
-Total: **83 manual saves** (15 active + 68 archived) + **1 autosave**.
+Total: **85 manual saves** (15 active + 70 archived) + **1 autosave**.
 
 ## Active Slots (`saves/`)
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
+| **Autosave** | **(Autosave) The End of the Road (77.5%)** | `SARC0015` | `v3106` | 2026-12-27 23:28 | 641.9 KB |
+| **Slot 12** | **The End of the Road (77.5%)** | `SARC0011` | `v9` | 2026-12-27 22:59 | 642 KB |
+| **Profile** | **Player** | `Player` | `v202` | 2026-12-27 22:29 | 2.3 KB |
+| **Slot 13** | **Honest Abe (99%)** | `SARC0012` | `v13` | 2026-12-27 17:38 | 627.8 KB |
 | **Slot 14** | **Honest Abe (99%)** | `SARC0013` | `v15` | 2026-12-27 11:33 | 633.6 KB |
-| **Autosave** | **(Autosave) Honest Abe (99%)** | `SARC0015` | `v3024` | 2026-12-27 11:32 | 633.4 KB |
-| **Profile** | **Player** | `Player` | `v194` | 2026-12-27 10:34 | 2.3 KB |
 | **Slot 9** | **Honest Abe (99%)** | `SARC0008` | `v9` | 2026-12-26 17:05 | 645.1 KB |
 | **Slot 8** | **Honest Abe (99%)** | `SARC0007` | `v10` | 2026-12-26 07:19 | 644.7 KB |
 | **Slot 7** | **Honest Abe (99%)** | `SARC0006` | `v9` | 2026-12-25 20:16 | 639.9 KB |
@@ -24,13 +26,13 @@ Total: **83 manual saves** (15 active + 68 archived) + **1 autosave**.
 | **Slot 1** | **VCIA Takedown (92.1%)** | `SARC0000` | `v9` | 2026-12-24 17:35 | 613.3 KB |
 | **Slot 11** | **VCIA Takedown (92.1%)** | `SARC0010` | `v8` | 2026-12-24 16:39 | 612.4 KB |
 | **Slot 10** | **VCIA Takedown (92.1%)** | `SARC0009` | `v8` | 2026-12-24 12:37 | 655.1 KB |
-| **Slot 12** | **Fully Catered (90.1%)** | `SARC0011` | `v8` | 2026-12-24 00:16 | 649.7 KB |
-| **Slot 13** | **Dirty Work (85.1%)** | `SARC0012` | `v12` | 2026-12-23 22:33 | 656.8 KB |
 
 ## Archived Saves (`archive/`)
 
 | Original Slot | Mission / Label | Container | Rev | Saved At | Size | Folder |
 |---|---|---|---|---|---|---|
+| **Slot 12** | **Fully Catered (90.1%)** | `SARC0011` | `v8` | 2026-12-24 00:16 | 649.7 KB | `archive/2026-12-24_0016_SARC0011_v8_Fully-Catered` |
+| **Slot 13** | **Dirty Work (85.1%)** | `SARC0012` | `v12` | 2026-12-23 22:33 | 656.8 KB | `archive/2026-12-23_2233_SARC0012_v12_Dirty-Work` |
 | **Slot 14** | **Fresh Evidence (81.2%)** | `SARC0013` | `v14` | 2026-12-23 19:43 | 648 KB | `archive/2026-12-23_1943_SARC0013_v14_Fresh-Evidence` |
 | **Slot 9** | **Fresh Evidence (81.2%)** | `SARC0008` | `v8` | 2026-12-23 19:40 | 656.2 KB | `archive/2026-12-23_1940_SARC0008_v8_Fresh-Evidence` |
 | **Slot 8** | **Fresh Evidence (81.2%)** | `SARC0007` | `v8` | 2026-12-23 16:45 | 631.8 KB | `archive/2026-12-23_1645_SARC0007_v8_Fresh-Evidence` |
