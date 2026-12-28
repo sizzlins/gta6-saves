@@ -1,36 +1,35 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Last updated: 2026-12-28 19:14 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
+Last updated: 2026-12-28 19:15 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
 
-Total: **85 manual saves** (15 active + 70 archived) + **1 autosave**.
+Total: **85 manual saves** (0 active + 85 archived) + **0 autosave**.
 
 ## Active Slots (`saves/`)
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
 | **Profile** | **Player** | `Player` | `v207` | 2026-12-28 19:10 | 2.3 KB |
-| **Autosave** | **(Autosave) The End of the Road (77.5%)** | `SARC0015` | `v3139` | 2026-12-28 19:09 | 650.6 KB |
-| **Slot 12** | **The End of the Road (77.5%)** | `SARC0011` | `v9` | 2026-12-27 22:59 | 642 KB |
-| **Slot 13** | **Honest Abe (99%)** | `SARC0012` | `v13` | 2026-12-27 17:38 | 627.8 KB |
-| **Slot 14** | **Honest Abe (99%)** | `SARC0013` | `v15` | 2026-12-27 11:33 | 633.6 KB |
-| **Slot 9** | **Honest Abe (99%)** | `SARC0008` | `v9` | 2026-12-26 17:05 | 645.1 KB |
-| **Slot 8** | **Honest Abe (99%)** | `SARC0007` | `v10` | 2026-12-26 07:19 | 644.7 KB |
-| **Slot 7** | **Honest Abe (99%)** | `SARC0006` | `v9` | 2026-12-25 20:16 | 639.9 KB |
 | **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v65` | 2026-12-25 19:40 | 7.5 KB |
-| **Slot 6** | **Honest Abe (99%)** | `SARC0005` | `v9` | 2026-12-25 18:16 | 624.4 KB |
-| **Slot 5** | **Honest Abe (99%)** | `SARC0004` | `v9` | 2026-12-25 11:24 | 621 KB |
-| **Slot 4** | **Honest Abe (99%)** | `SARC0003` | `v9` | 2026-12-25 03:52 | 627.7 KB |
-| **Slot 3** | **Honest Abe (99%)** | `SARC0002` | `v11` | 2026-12-25 03:43 | 627.1 KB |
-| **Slot 15** | **Honest Abe (99%)** | `SARC0014` | `v12` | 2026-12-24 21:21 | 618.3 KB |
-| **Slot 2** | **Honest Abe (99%)** | `SARC0001` | `v10` | 2026-12-24 21:05 | 618.6 KB |
-| **Slot 1** | **VCIA Takedown (92.1%)** | `SARC0000` | `v9` | 2026-12-24 17:35 | 613.3 KB |
-| **Slot 11** | **VCIA Takedown (92.1%)** | `SARC0010` | `v8` | 2026-12-24 16:39 | 612.4 KB |
-| **Slot 10** | **VCIA Takedown (92.1%)** | `SARC0009` | `v8` | 2026-12-24 12:37 | 655.1 KB |
 
 ## Archived Saves (`archive/`)
 
 | Original Slot | Mission / Label | Container | Rev | Saved At | Size | Folder |
 |---|---|---|---|---|---|---|
+| **Slot 12** | **The End of the Road (77.5%)** | `SARC0011` | `v9` | 2026-12-27 22:59 | 642 KB | `archive/2026-12-27_2259_SARC0011_v9_The-End-of-the-Road` |
+| **Slot 13** | **Honest Abe (99%)** | `SARC0012` | `v13` | 2026-12-27 17:38 | 627.8 KB | `archive/2026-12-27_1738_SARC0012_v13_Honest-Abe` |
+| **Slot 14** | **Honest Abe (99%)** | `SARC0013` | `v15` | 2026-12-27 11:33 | 633.6 KB | `archive/2026-12-27_1133_SARC0013_v15_Honest-Abe` |
+| **Slot 9** | **Honest Abe (99%)** | `SARC0008` | `v9` | 2026-12-26 17:05 | 645.1 KB | `archive/2026-12-26_1705_SARC0008_v9_Honest-Abe` |
+| **Slot 8** | **Honest Abe (99%)** | `SARC0007` | `v10` | 2026-12-26 07:19 | 644.7 KB | `archive/2026-12-26_0719_SARC0007_v10_Honest-Abe` |
+| **Slot 7** | **Honest Abe (99%)** | `SARC0006` | `v9` | 2026-12-25 20:16 | 639.9 KB | `archive/2026-12-25_2016_SARC0006_v9_Honest-Abe` |
+| **Slot 6** | **Honest Abe (99%)** | `SARC0005` | `v9` | 2026-12-25 18:16 | 624.4 KB | `archive/2026-12-25_1816_SARC0005_v9_Honest-Abe` |
+| **Slot 5** | **Honest Abe (99%)** | `SARC0004` | `v9` | 2026-12-25 11:24 | 621 KB | `archive/2026-12-25_1124_SARC0004_v9_Honest-Abe` |
+| **Slot 4** | **Honest Abe (99%)** | `SARC0003` | `v9` | 2026-12-25 03:52 | 627.7 KB | `archive/2026-12-25_0352_SARC0003_v9_Honest-Abe` |
+| **Slot 3** | **Honest Abe (99%)** | `SARC0002` | `v11` | 2026-12-25 03:43 | 627.1 KB | `archive/2026-12-25_0343_SARC0002_v11_Honest-Abe` |
+| **Slot 15** | **Honest Abe (99%)** | `SARC0014` | `v12` | 2026-12-24 21:21 | 618.3 KB | `archive/2026-12-24_2121_SARC0014_v12_Honest-Abe` |
+| **Slot 2** | **Honest Abe (99%)** | `SARC0001` | `v10` | 2026-12-24 21:05 | 618.6 KB | `archive/2026-12-24_2105_SARC0001_v10_Honest-Abe` |
+| **Slot 1** | **VCIA Takedown (92.1%)** | `SARC0000` | `v9` | 2026-12-24 17:35 | 613.3 KB | `archive/2026-12-24_1735_SARC0000_v9_VCIA-Takedown` |
+| **Slot 11** | **VCIA Takedown (92.1%)** | `SARC0010` | `v8` | 2026-12-24 16:39 | 612.4 KB | `archive/2026-12-24_1639_SARC0010_v8_VCIA-Takedown` |
+| **Slot 10** | **VCIA Takedown (92.1%)** | `SARC0009` | `v8` | 2026-12-24 12:37 | 655.1 KB | `archive/2026-12-24_1237_SARC0009_v8_VCIA-Takedown` |
 | **Slot 12** | **Fully Catered (90.1%)** | `SARC0011` | `v8` | 2026-12-24 00:16 | 649.7 KB | `archive/2026-12-24_0016_SARC0011_v8_Fully-Catered` |
 | **Slot 13** | **Dirty Work (85.1%)** | `SARC0012` | `v12` | 2026-12-23 22:33 | 656.8 KB | `archive/2026-12-23_2233_SARC0012_v12_Dirty-Work` |
 | **Slot 14** | **Fresh Evidence (81.2%)** | `SARC0013` | `v14` | 2026-12-23 19:43 | 648 KB | `archive/2026-12-23_1943_SARC0013_v14_Fresh-Evidence` |
