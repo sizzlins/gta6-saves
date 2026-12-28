@@ -153,6 +153,7 @@ cd /d "%DEST%"
 git add -A README.md saves/ storage/ settings.ini menu_style.ini vodka/ backup-saves.cmd
 if exist darner git add -A darner/
 if exist tequila git add -A tequila/
+if exist playthrough-1 git add -A playthrough-1/
 if exist archive git add -A archive/
 if exist photos git add -A photos/
 if exist update-save-readme.ps1 git rm -f update-save-readme.ps1 >nul 2>&1
@@ -439,13 +440,31 @@ $darnerSub = Join-Path $DestDir 'darner'
 $hasDarner = ($Label -eq 'Larp') -and (Test-Path -LiteralPath (Join-Path $darnerSub $saveRel))
 $vodkaSub = Join-Path $DestDir 'vodka'
 $hasVodka = ($Label -eq 'Larp') -and (Test-Path -LiteralPath (Join-Path $vodkaSub $saveRel))
+$p1Sub = Join-Path $DestDir 'playthrough-1'
+$hasP1 = ($Label -eq 'Larp') -and (Test-Path -LiteralPath (Join-Path $p1Sub $saveRel))
 
 $md = @()
 $md += '# GTA 6 Save Backups (`7952987A`)'
 $md += ''
 $md += "Last updated: $(Get-Date -Format 'yyyy-MM-dd HH:mm') (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility)."
 
-if ($hasTequila -or $hasDarner -or $hasVodka) {
+if ($hasTequila -or $hasDarner -or $hasVodka -or $hasP1) {
+    if ($hasVodka) {
+        $md += ''
+        $md += '## VODKA — Playthrough 2 (`vodka/`)'
+        $md += ''
+        $md += 'Also mirrored in [`vodka/README.md`](vodka/README.md).'
+        $md += ''
+        $md += Build-SaveSection -baseDir $vodkaSub -runnerLabel 'Vodka' -prefix 'vodka/' -subHeading '###'
+    }
+    if ($hasP1) {
+        $md += ''
+        $md += '## Playthrough 1 Archive Snapshot (`playthrough-1/`)'
+        $md += ''
+        $md += 'Frozen complete backup of Playthrough 1 (including `SARC0015 v3139` autosave and all 15 manual slots, also tagged `playthrough-1`).'
+        $md += ''
+        $md += Build-SaveSection -baseDir $p1Sub -runnerLabel 'Vodka' -prefix 'playthrough-1/' -subHeading '###'
+    }
     if ($hasTequila) {
         $md += ''
         $md += '## Tequila (`tequila/`)'
@@ -461,14 +480,6 @@ if ($hasTequila -or $hasDarner -or $hasVodka) {
         $md += 'Also mirrored in [`darner/README.md`](darner/README.md).'
         $md += ''
         $md += Build-SaveSection -baseDir $darnerSub -runnerLabel 'Darner' -prefix 'darner/' -subHeading '###'
-    }
-    if ($hasVodka) {
-        $md += ''
-        $md += '## VODKA (`vodka/`)'
-        $md += ''
-        $md += 'Also mirrored in [`vodka/README.md`](vodka/README.md).'
-        $md += ''
-        $md += Build-SaveSection -baseDir $vodkaSub -runnerLabel 'Vodka' -prefix 'vodka/' -subHeading '###'
     }
     $md += ''
     $md += '## LarpCity (`saves/`)'
