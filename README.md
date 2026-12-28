@@ -1,6 +1,6 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Last updated: 2026-12-27 23:30 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
+Last updated: 2026-12-28 15:20 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
 
 ## Tequila (`tequila/`)
 
@@ -82,9 +82,9 @@ Total: **85 manual saves** (15 active + 70 archived) + **1 autosave**.
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
-| **Autosave** | **(Autosave) The End of the Road (77.5%)** | `SARC0015` | `v3106` | 2026-12-27 23:28 | 641.9 KB |
+| **Autosave** | **(Autosave) The End of the Road (77.5%)** | `SARC0015` | `v3110` | 2026-12-28 14:49 | 625.5 KB |
+| **Profile** | **Player** | `Player` | `v204` | 2026-12-28 14:46 | 2.3 KB |
 | **Slot 12** | **The End of the Road (77.5%)** | `SARC0011` | `v9` | 2026-12-27 22:59 | 642 KB |
-| **Profile** | **Player** | `Player` | `v202` | 2026-12-27 22:29 | 2.3 KB |
 | **Slot 13** | **Honest Abe (99%)** | `SARC0012` | `v13` | 2026-12-27 17:38 | 627.8 KB |
 | **Slot 14** | **Honest Abe (99%)** | `SARC0013` | `v15` | 2026-12-27 11:33 | 633.6 KB |
 | **Slot 9** | **Honest Abe (99%)** | `SARC0008` | `v9` | 2026-12-26 17:05 | 645.1 KB |
