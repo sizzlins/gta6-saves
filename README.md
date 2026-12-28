@@ -1,19 +1,21 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Last updated: 2026-12-28 19:16 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
+Last updated: 2026-12-28 21:58 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
 
 ## VODKA - Playthrough 2 (`vodka/`)
 
 Also mirrored in [`vodka/README.md`](vodka/README.md).
 
-Total: **85 manual saves** (0 active + 85 archived) + **0 autosave**.
+Total: **86 manual saves** (1 active + 85 archived) + **1 autosave**.
 
 ### Active Slots (`vodka/saves/`)
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
-| **Profile** | **Player** | `Player` | `v207` | 2026-12-28 19:10 | 2.3 KB |
-| **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v65` | 2026-12-25 19:40 | 7.5 KB |
+| **Slot 1** | **Island Dreams (9.9%)** | `SARC0000` | `v2` | 2026-12-28 21:57 | 323.5 KB |
+| **Autosave** | **(Autosave) Island Dreams (9.9%)** | `SARC0015` | `v55` | 2026-12-28 21:56 | 323.7 KB |
+| **Profile** | **Player** | `Player` | `v208` | 2026-12-28 19:22 | 2.3 KB |
+| **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v68` | 2026-12-28 19:22 | 7.5 KB |
 
 ### Archived Saves (`vodka/archive/`)
 
