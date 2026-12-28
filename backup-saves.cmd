@@ -451,7 +451,7 @@ $md += "Last updated: $(Get-Date -Format 'yyyy-MM-dd HH:mm') (auto-generated fro
 if ($hasTequila -or $hasDarner -or $hasVodka -or $hasP1) {
     if ($hasVodka) {
         $md += ''
-        $md += '## VODKA — Playthrough 2 (`vodka/`)'
+        $md += '## VODKA - Playthrough 2 (`vodka/`)'
         $md += ''
         $md += 'Also mirrored in [`vodka/README.md`](vodka/README.md).'
         $md += ''

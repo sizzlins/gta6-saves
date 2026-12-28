@@ -1,8 +1,8 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Last updated: 2026-12-28 19:15 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
+Last updated: 2026-12-28 19:16 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
 
-## VODKA â€” Playthrough 2 (`vodka/`)
+## VODKA - Playthrough 2 (`vodka/`)
 
 Also mirrored in [`vodka/README.md`](vodka/README.md).
 
