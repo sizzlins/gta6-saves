@@ -1,6 +1,6 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Last updated: 2026-12-30 12:59 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
+Last updated: 2026-12-30 23:56 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
 
 Total: **27 manual saves** (11 active + 16 archived) + **1 autosave**.
 
@@ -8,9 +8,9 @@ Total: **27 manual saves** (11 active + 16 archived) + **1 autosave**.
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
+| **Autosave** | **(Autosave) Day Release (15.8%)** | `SARC0015` | `v514` | 2026-12-30 13:14 | 365.7 KB |
+| **Profile** | **Player** | `Player` | `v219` | 2026-12-30 13:07 | 2.3 KB |
 | **Slot 7** | **Day Release (15.8%)** | `SARC0006` | `v1` | 2026-12-30 06:29 | 376.6 KB |
-| **Autosave** | **(Autosave) Day Release (15.8%)** | `SARC0015` | `v508` | 2026-12-30 06:28 | 374.7 KB |
-| **Profile** | **Player** | `Player` | `v218` | 2026-12-30 03:07 | 2.3 KB |
 | **Slot 8** | **Day Release (15.8%)** | `SARC0007` | `v1` | 2026-12-29 21:46 | 381.2 KB |
 | **Slot 9** | **Down to Earth (14.9%)** | `SARC0008` | `v1` | 2026-12-29 18:00 | 373.5 KB |
 | **Slot 10** | **Down to Earth (14.9%)** | `SARC0009` | `v1` | 2026-12-29 17:51 | 369.4 KB |

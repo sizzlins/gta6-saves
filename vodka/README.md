@@ -1,16 +1,21 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Last updated: 2026-12-30 12:59 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
+Last updated: 2026-12-30 23:56 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
 
-Total: **96 manual saves** (11 active + 85 archived) + **1 autosave**.
+Total: **101 manual saves** (15 active + 86 archived) + **1 autosave**.
 
 ## Active Slots (`saves/`)
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
+| **Slot 1** | **Overnight Charges (27.7%)** | `SARC0000` | `v3` | 2026-12-30 23:53 | 408 KB |
+| **Autosave** | **(Autosave) Overnight Charges (27.7%)** | `SARC0015` | `v658` | 2026-12-30 23:53 | 408.2 KB |
+| **Profile** | **Player** | `Player` | `v222` | 2026-12-30 22:32 | 2.3 KB |
+| **Slot 3** | **Recalibration (20.8%)** | `SARC0002` | `v1` | 2026-12-30 22:08 | 399.1 KB |
+| **Slot 4** | **Recalibration (20.8%)** | `SARC0003` | `v1` | 2026-12-30 20:23 | 390.5 KB |
+| **Slot 5** | **Building a Life (17.8%)** | `SARC0004` | `v1` | 2026-12-30 15:45 | 384.6 KB |
+| **Slot 6** | **Building a Life (17.8%)** | `SARC0005` | `v1` | 2026-12-30 14:35 | 375 KB |
 | **Slot 7** | **Day Release (15.8%)** | `SARC0006` | `v1` | 2026-12-30 06:29 | 376.6 KB |
-| **Autosave** | **(Autosave) Day Release (15.8%)** | `SARC0015` | `v508` | 2026-12-30 06:28 | 374.7 KB |
-| **Profile** | **Player** | `Player` | `v218` | 2026-12-30 03:07 | 2.3 KB |
 | **Slot 8** | **Day Release (15.8%)** | `SARC0007` | `v1` | 2026-12-29 21:46 | 381.2 KB |
 | **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v70` | 2026-12-29 20:13 | 7.5 KB |
 | **Slot 9** | **Down to Earth (14.9%)** | `SARC0008` | `v1` | 2026-12-29 18:00 | 373.5 KB |
@@ -21,12 +26,12 @@ Total: **96 manual saves** (11 active + 85 archived) + **1 autosave**.
 | **Slot 14** | **Feng Shui (10.9%)** | `SARC0013` | `v1` | 2026-12-29 00:58 | 328.9 KB |
 | **Slot 15** | **Feng Shui (10.9%)** | `SARC0014` | `v2` | 2026-12-28 23:35 | 324 KB |
 | **Slot 2** | **Island Dreams (9.9%)** | `SARC0001` | `v1` | 2026-12-28 22:46 | 323.5 KB |
-| **Slot 1** | **Island Dreams (9.9%)** | `SARC0000` | `v2` | 2026-12-28 21:57 | 323.5 KB |
 
 ## Archived Saves (`archive/`)
 
 | Original Slot | Mission / Label | Container | Rev | Saved At | Size | Folder |
 |---|---|---|---|---|---|---|
+| **Slot 1** | **Island Dreams (9.9%)** | `SARC0000` | `v2` | 2026-12-28 21:57 | 323.5 KB | `archive/2026-12-28_2157_SARC0000_v2_Island-Dreams` |
 | **Slot 12** | **The End of the Road (77.5%)** | `SARC0011` | `v9` | 2026-12-27 22:59 | 642 KB | `archive/2026-12-27_2259_SARC0011_v9_The-End-of-the-Road` |
 | **Slot 13** | **Honest Abe (99%)** | `SARC0012` | `v13` | 2026-12-27 17:38 | 627.8 KB | `archive/2026-12-27_1738_SARC0012_v13_Honest-Abe` |
 | **Slot 14** | **Honest Abe (99%)** | `SARC0013` | `v15` | 2026-12-27 11:33 | 633.6 KB | `archive/2026-12-27_1133_SARC0013_v15_Honest-Abe` |
