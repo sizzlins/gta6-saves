@@ -1,17 +1,27 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Last updated: 2026-12-28 21:58 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
+Last updated: 2026-12-30 12:59 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
 
-Total: **86 manual saves** (1 active + 85 archived) + **1 autosave**.
+Total: **96 manual saves** (11 active + 85 archived) + **1 autosave**.
 
 ## Active Slots (`saves/`)
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
+| **Slot 7** | **Day Release (15.8%)** | `SARC0006` | `v1` | 2026-12-30 06:29 | 376.6 KB |
+| **Autosave** | **(Autosave) Day Release (15.8%)** | `SARC0015` | `v508` | 2026-12-30 06:28 | 374.7 KB |
+| **Profile** | **Player** | `Player` | `v218` | 2026-12-30 03:07 | 2.3 KB |
+| **Slot 8** | **Day Release (15.8%)** | `SARC0007` | `v1` | 2026-12-29 21:46 | 381.2 KB |
+| **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v70` | 2026-12-29 20:13 | 7.5 KB |
+| **Slot 9** | **Down to Earth (14.9%)** | `SARC0008` | `v1` | 2026-12-29 18:00 | 373.5 KB |
+| **Slot 10** | **Down to Earth (14.9%)** | `SARC0009` | `v1` | 2026-12-29 17:51 | 369.4 KB |
+| **Slot 11** | **Down to Earth (14.9%)** | `SARC0010` | `v1` | 2026-12-29 17:28 | 362.3 KB |
+| **Slot 12** | **Buck Me (13.9%)** | `SARC0011` | `v1` | 2026-12-29 14:37 | 348.2 KB |
+| **Slot 13** | **Buck Me (13.9%)** | `SARC0012` | `v1` | 2026-12-29 02:23 | 339.6 KB |
+| **Slot 14** | **Feng Shui (10.9%)** | `SARC0013` | `v1` | 2026-12-29 00:58 | 328.9 KB |
+| **Slot 15** | **Feng Shui (10.9%)** | `SARC0014` | `v2` | 2026-12-28 23:35 | 324 KB |
+| **Slot 2** | **Island Dreams (9.9%)** | `SARC0001` | `v1` | 2026-12-28 22:46 | 323.5 KB |
 | **Slot 1** | **Island Dreams (9.9%)** | `SARC0000` | `v2` | 2026-12-28 21:57 | 323.5 KB |
-| **Autosave** | **(Autosave) Island Dreams (9.9%)** | `SARC0015` | `v55` | 2026-12-28 21:56 | 323.7 KB |
-| **Profile** | **Player** | `Player` | `v208` | 2026-12-28 19:22 | 2.3 KB |
-| **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v68` | 2026-12-28 19:22 | 7.5 KB |
 
 ## Archived Saves (`archive/`)
 
