@@ -1,40 +1,44 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Last updated: 2026-12-30 23:56 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
+Last updated: 2027-01-01 04:10 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
 
 ## VODKA - Playthrough 2 (`vodka/`)
 
 Also mirrored in [`vodka/README.md`](vodka/README.md).
 
-Total: **101 manual saves** (15 active + 86 archived) + **1 autosave**.
+Total: **105 manual saves** (15 active + 90 archived) + **1 autosave**.
 
 ### Active Slots (`vodka/saves/`)
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
+| **Slot 13** | **Afternoon Delight (34.7%)** | `SARC0012` | `v2` | 2027-01-01 04:08 | 456.8 KB |
+| **Autosave** | **(Autosave) Afternoon Delight (34.7%)** | `SARC0015` | `v818` | 2027-01-01 04:08 | 456.7 KB |
+| **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v73` | 2027-01-01 03:39 | 7.5 KB |
+| **Profile** | **Player** | `Player` | `v237` | 2027-01-01 02:20 | 2.3 KB |
+| **Slot 14** | **Coffee Break (33.7%)** | `SARC0013` | `v2` | 2026-12-31 23:18 | 433.3 KB |
+| **Slot 15** | **Coffee Break (33.7%)** | `SARC0014` | `v3` | 2026-12-31 18:41 | 438.5 KB |
+| **Slot 2** | **Moses (30.7%)** | `SARC0001` | `v2` | 2026-12-31 02:09 | 418.4 KB |
 | **Slot 1** | **Overnight Charges (27.7%)** | `SARC0000` | `v3` | 2026-12-30 23:53 | 408 KB |
-| **Autosave** | **(Autosave) Overnight Charges (27.7%)** | `SARC0015` | `v658` | 2026-12-30 23:53 | 408.2 KB |
-| **Profile** | **Player** | `Player` | `v222` | 2026-12-30 22:32 | 2.3 KB |
 | **Slot 3** | **Recalibration (20.8%)** | `SARC0002` | `v1` | 2026-12-30 22:08 | 399.1 KB |
 | **Slot 4** | **Recalibration (20.8%)** | `SARC0003` | `v1` | 2026-12-30 20:23 | 390.5 KB |
 | **Slot 5** | **Building a Life (17.8%)** | `SARC0004` | `v1` | 2026-12-30 15:45 | 384.6 KB |
 | **Slot 6** | **Building a Life (17.8%)** | `SARC0005` | `v1` | 2026-12-30 14:35 | 375 KB |
 | **Slot 7** | **Day Release (15.8%)** | `SARC0006` | `v1` | 2026-12-30 06:29 | 376.6 KB |
 | **Slot 8** | **Day Release (15.8%)** | `SARC0007` | `v1` | 2026-12-29 21:46 | 381.2 KB |
-| **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v70` | 2026-12-29 20:13 | 7.5 KB |
 | **Slot 9** | **Down to Earth (14.9%)** | `SARC0008` | `v1` | 2026-12-29 18:00 | 373.5 KB |
 | **Slot 10** | **Down to Earth (14.9%)** | `SARC0009` | `v1` | 2026-12-29 17:51 | 369.4 KB |
 | **Slot 11** | **Down to Earth (14.9%)** | `SARC0010` | `v1` | 2026-12-29 17:28 | 362.3 KB |
 | **Slot 12** | **Buck Me (13.9%)** | `SARC0011` | `v1` | 2026-12-29 14:37 | 348.2 KB |
-| **Slot 13** | **Buck Me (13.9%)** | `SARC0012` | `v1` | 2026-12-29 02:23 | 339.6 KB |
-| **Slot 14** | **Feng Shui (10.9%)** | `SARC0013` | `v1` | 2026-12-29 00:58 | 328.9 KB |
-| **Slot 15** | **Feng Shui (10.9%)** | `SARC0014` | `v2` | 2026-12-28 23:35 | 324 KB |
-| **Slot 2** | **Island Dreams (9.9%)** | `SARC0001` | `v1` | 2026-12-28 22:46 | 323.5 KB |
 
 ### Archived Saves (`vodka/archive/`)
 
 | Original Slot | Mission / Label | Container | Rev | Saved At | Size | Folder |
 |---|---|---|---|---|---|---|
+| **Slot 13** | **Buck Me (13.9%)** | `SARC0012` | `v1` | 2026-12-29 02:23 | 339.6 KB | `vodka/archive/2026-12-29_0223_SARC0012_v1_Buck-Me` |
+| **Slot 14** | **Feng Shui (10.9%)** | `SARC0013` | `v1` | 2026-12-29 00:58 | 328.9 KB | `vodka/archive/2026-12-29_0058_SARC0013_v1_Feng-Shui` |
+| **Slot 15** | **Feng Shui (10.9%)** | `SARC0014` | `v2` | 2026-12-28 23:35 | 324 KB | `vodka/archive/2026-12-28_2335_SARC0014_v2_Feng-Shui` |
+| **Slot 2** | **Island Dreams (9.9%)** | `SARC0001` | `v1` | 2026-12-28 22:46 | 323.5 KB | `vodka/archive/2026-12-28_2246_SARC0001_v1_Island-Dreams` |
 | **Slot 1** | **Island Dreams (9.9%)** | `SARC0000` | `v2` | 2026-12-28 21:57 | 323.5 KB | `vodka/archive/2026-12-28_2157_SARC0000_v2_Island-Dreams` |
 | **Slot 12** | **The End of the Road (77.5%)** | `SARC0011` | `v9` | 2026-12-27 22:59 | 642 KB | `vodka/archive/2026-12-27_2259_SARC0011_v9_The-End-of-the-Road` |
 | **Slot 13** | **Honest Abe (99%)** | `SARC0012` | `v13` | 2026-12-27 17:38 | 627.8 KB | `vodka/archive/2026-12-27_1738_SARC0012_v13_Honest-Abe` |
@@ -161,14 +165,21 @@ Total: **15 manual saves** + **1 autosave**.
 
 Also mirrored in [`tequila/README.md`](tequila/README.md).
 
-Total: **27 manual saves** (11 active + 16 archived) + **1 autosave**.
+Total: **34 manual saves** (15 active + 19 archived) + **1 autosave**.
 
 ### Active Slots (`tequila/saves/`)
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
-| **Autosave** | **(Autosave) Day Release (15.8%)** | `SARC0015` | `v514` | 2026-12-30 13:14 | 365.7 KB |
-| **Profile** | **Player** | `Player` | `v219` | 2026-12-30 13:07 | 2.3 KB |
+| **Autosave** | **(Autosave) Coffee Break (33.7%)** | `SARC0015` | `v761` | 2027-01-01 02:19 | 428.2 KB |
+| **Profile** | **Player** | `Player` | `v230` | 2027-01-01 02:12 | 2.3 KB |
+| **Slot 15** | **Coffee Break (33.7%)** | `SARC0014` | `v3` | 2026-12-31 18:41 | 438.5 KB |
+| **Slot 2** | **Moses (30.7%)** | `SARC0001` | `v2` | 2026-12-31 02:09 | 418.4 KB |
+| **Slot 1** | **Overnight Charges (27.7%)** | `SARC0000` | `v3` | 2026-12-30 23:53 | 408 KB |
+| **Slot 3** | **Recalibration (20.8%)** | `SARC0002` | `v1` | 2026-12-30 22:08 | 399.1 KB |
+| **Slot 4** | **Recalibration (20.8%)** | `SARC0003` | `v1` | 2026-12-30 20:23 | 390.5 KB |
+| **Slot 5** | **Building a Life (17.8%)** | `SARC0004` | `v1` | 2026-12-30 15:45 | 384.6 KB |
+| **Slot 6** | **Building a Life (17.8%)** | `SARC0005` | `v1` | 2026-12-30 14:35 | 375 KB |
 | **Slot 7** | **Day Release (15.8%)** | `SARC0006` | `v1` | 2026-12-30 06:29 | 376.6 KB |
 | **Slot 8** | **Day Release (15.8%)** | `SARC0007` | `v1` | 2026-12-29 21:46 | 381.2 KB |
 | **Slot 9** | **Down to Earth (14.9%)** | `SARC0008` | `v1` | 2026-12-29 18:00 | 373.5 KB |
@@ -177,15 +188,15 @@ Total: **27 manual saves** (11 active + 16 archived) + **1 autosave**.
 | **Slot 12** | **Buck Me (13.9%)** | `SARC0011` | `v1` | 2026-12-29 14:37 | 348.2 KB |
 | **Slot 13** | **Buck Me (13.9%)** | `SARC0012` | `v1` | 2026-12-29 02:23 | 339.6 KB |
 | **Slot 14** | **Feng Shui (10.9%)** | `SARC0013` | `v1` | 2026-12-29 00:58 | 328.9 KB |
-| **Slot 15** | **Feng Shui (10.9%)** | `SARC0014` | `v2` | 2026-12-28 23:35 | 324 KB |
-| **Slot 2** | **Island Dreams (9.9%)** | `SARC0001` | `v1` | 2026-12-28 22:46 | 323.5 KB |
-| **Slot 1** | **Island Dreams (9.9%)** | `SARC0000` | `v2` | 2026-12-28 21:57 | 323.5 KB |
 | **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v65` | 2026-12-25 19:40 | 7.5 KB |
 
 ### Archived Saves (`tequila/archive/`)
 
 | Original Slot | Mission / Label | Container | Rev | Saved At | Size | Folder |
 |---|---|---|---|---|---|---|
+| **Slot 15** | **Feng Shui (10.9%)** | `SARC0014` | `v2` | 2026-12-28 23:35 | 324 KB | `tequila/archive/2026-12-28_2335_SARC0014_v2_Feng-Shui` |
+| **Slot 2** | **Island Dreams (9.9%)** | `SARC0001` | `v1` | 2026-12-28 22:46 | 323.5 KB | `tequila/archive/2026-12-28_2246_SARC0001_v1_Island-Dreams` |
+| **Slot 1** | **Island Dreams (9.9%)** | `SARC0000` | `v2` | 2026-12-28 21:57 | 323.5 KB | `tequila/archive/2026-12-28_2157_SARC0000_v2_Island-Dreams` |
 | **Slot 13** | **Honest Abe (99%)** | `SARC0012` | `v13` | 2026-12-27 17:38 | 627.8 KB | `tequila/archive/2026-12-27_1738_SARC0012_v13_Honest-Abe` |
 | **Slot 14** | **Honest Abe (99%)** | `SARC0013` | `v15` | 2026-12-27 11:33 | 633.6 KB | `tequila/archive/2026-12-27_1133_SARC0013_v15_Honest-Abe` |
 | **Slot 9** | **Honest Abe (99%)** | `SARC0008` | `v9` | 2026-12-26 17:05 | 645.1 KB | `tequila/archive/2026-12-26_1705_SARC0008_v9_Honest-Abe` |
