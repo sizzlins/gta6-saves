@@ -1,17 +1,18 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Last updated: 2027-01-01 04:10 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
+Last updated: 2027-01-01 15:43 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
 
-Total: **105 manual saves** (15 active + 90 archived) + **1 autosave**.
+Total: **106 manual saves** (15 active + 91 archived) + **1 autosave**.
 
 ## Active Slots (`saves/`)
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
+| **Slot 12** | **Thrillbillies (35.6%)** | `SARC0011` | `v2` | 2027-01-01 15:41 | 449.3 KB |
+| **Autosave** | **(Autosave) Thrillbillies (35.6%)** | `SARC0015` | `v840` | 2027-01-01 15:40 | 449 KB |
+| **Profile** | **Player** | `Player` | `v239` | 2027-01-01 15:33 | 2.3 KB |
 | **Slot 13** | **Afternoon Delight (34.7%)** | `SARC0012` | `v2` | 2027-01-01 04:08 | 456.8 KB |
-| **Autosave** | **(Autosave) Afternoon Delight (34.7%)** | `SARC0015` | `v818` | 2027-01-01 04:08 | 456.7 KB |
 | **Profile** | **Profile Settings** | `SettingsProfileSettings` | `v73` | 2027-01-01 03:39 | 7.5 KB |
-| **Profile** | **Player** | `Player` | `v237` | 2027-01-01 02:20 | 2.3 KB |
 | **Slot 14** | **Coffee Break (33.7%)** | `SARC0013` | `v2` | 2026-12-31 23:18 | 433.3 KB |
 | **Slot 15** | **Coffee Break (33.7%)** | `SARC0014` | `v3` | 2026-12-31 18:41 | 438.5 KB |
 | **Slot 2** | **Moses (30.7%)** | `SARC0001` | `v2` | 2026-12-31 02:09 | 418.4 KB |
@@ -25,12 +26,12 @@ Total: **105 manual saves** (15 active + 90 archived) + **1 autosave**.
 | **Slot 9** | **Down to Earth (14.9%)** | `SARC0008` | `v1` | 2026-12-29 18:00 | 373.5 KB |
 | **Slot 10** | **Down to Earth (14.9%)** | `SARC0009` | `v1` | 2026-12-29 17:51 | 369.4 KB |
 | **Slot 11** | **Down to Earth (14.9%)** | `SARC0010` | `v1` | 2026-12-29 17:28 | 362.3 KB |
-| **Slot 12** | **Buck Me (13.9%)** | `SARC0011` | `v1` | 2026-12-29 14:37 | 348.2 KB |
 
 ## Archived Saves (`archive/`)
 
 | Original Slot | Mission / Label | Container | Rev | Saved At | Size | Folder |
 |---|---|---|---|---|---|---|
+| **Slot 12** | **Buck Me (13.9%)** | `SARC0011` | `v1` | 2026-12-29 14:37 | 348.2 KB | `archive/2026-12-29_1437_SARC0011_v1_Buck-Me` |
 | **Slot 13** | **Buck Me (13.9%)** | `SARC0012` | `v1` | 2026-12-29 02:23 | 339.6 KB | `archive/2026-12-29_0223_SARC0012_v1_Buck-Me` |
 | **Slot 14** | **Feng Shui (10.9%)** | `SARC0013` | `v1` | 2026-12-29 00:58 | 328.9 KB | `archive/2026-12-29_0058_SARC0013_v1_Feng-Shui` |
 | **Slot 15** | **Feng Shui (10.9%)** | `SARC0014` | `v2` | 2026-12-28 23:35 | 324 KB | `archive/2026-12-28_2335_SARC0014_v2_Feng-Shui` |

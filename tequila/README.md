@@ -1,6 +1,6 @@
 ﻿# GTA 6 Save Backups (`7952987A`)
 
-Last updated: 2027-01-01 04:10 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
+Last updated: 2027-01-01 15:44 (auto-generated from save headers; folder names kept intact for Xbox/LarpCity/VODKA/Darner/Tequila compatibility).
 
 Total: **34 manual saves** (15 active + 19 archived) + **1 autosave**.
 
@@ -8,8 +8,8 @@ Total: **34 manual saves** (15 active + 19 archived) + **1 autosave**.
 
 | Slot | Mission / Label | Container | Rev | Saved At | Size |
 |---|---|---|---|---|---|
-| **Autosave** | **(Autosave) Coffee Break (33.7%)** | `SARC0015` | `v761` | 2027-01-01 02:19 | 428.2 KB |
-| **Profile** | **Player** | `Player` | `v230` | 2027-01-01 02:12 | 2.3 KB |
+| **Autosave** | **(Autosave) Coffee Break (33.7%)** | `SARC0015` | `v767` | 2027-01-01 15:31 | 420.9 KB |
+| **Profile** | **Player** | `Player` | `v233` | 2027-01-01 15:29 | 2.3 KB |
 | **Slot 15** | **Coffee Break (33.7%)** | `SARC0014` | `v3` | 2026-12-31 18:41 | 438.5 KB |
 | **Slot 2** | **Moses (30.7%)** | `SARC0001` | `v2` | 2026-12-31 02:09 | 418.4 KB |
 | **Slot 1** | **Overnight Charges (27.7%)** | `SARC0000` | `v3` | 2026-12-30 23:53 | 408 KB |
